@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kaṭha 2.1.9 — Adhyāya 2, Vallī 1 — The Inward Turn: “यतश्चोदेति सूर्योऽस्तं यत्र च गच्छति ।” — English and Marathi translation, word-by-word analysis and commentary. Kaṭha Upaniṣad Study.">
+<title>Kaṭha 2.1.9 — Adhyāya 2, Vallī 1 — The Inward Turn</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kaṭha Upaniṣad Study</span><span class="bl-mr lang-mr">कठ उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ सह नाववतु सह नौ भुनक्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kaṭha</span><span class="bl-mr lang-mr">कठ</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Adhyāya 2, Vallī 1 — The Inward Turn</span><span class="bl-mr lang-mr">अध्याय 2, वल्ली 1 — अंतर्मुखता</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mantra 2.1.9</span><span class="bl-mr lang-mr">मंत्र 2.1.9</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mantra 2.1.9</span><span class="bl-mr lang-mr">मंत्र 2.1.9</span></h1>
+<p class="meta"><span class="bl-en lang-en">Adhyāya 2, Vallī 1 — The Inward Turn · चतुर्थी वल्ली · Mantra 80 of 120</span><span class="bl-mr lang-mr">अध्याय 2, वल्ली 1 — अंतर्मुखता · चतुर्थी वल्ली · मंत्र 80 / 120</span></p>
+<p class="chandas"><span class="bl-en lang-en">Form · gadya-padya (mixed prose and verse) · Mixed prose and verse (gadya-padya) — segments of 14, 15, 4 syllables (counted from the received text)</span><span class="bl-mr lang-mr">रूप · गद्य-पद्य (मिश्र) — खंड: 14, 15, 4 अक्षरे (प्राप्त पाठावरून मोजलेले)</span></p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">यतश्चोदेति सूर्योऽस्तं यत्र च गच्छति ।<br>तं देवाः सर्वेऽर्पितास्तदु नात्येति कश्चन ।<br>एतद्वै तत् ॥ ९ ॥</div>
+  <div class="verse-iast">yataś codeti sūryo &#x27;staṃ yatra ca gacchati |<br>taṃ devāḥ sarve &#x27;rpitās tad u nātyeti kaścana |<br>etad vai tat || 9 ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">यतः च उत्-एति सूर्यः अस्तम् यत्र च गच्छति ।<br>तम् देवाः सर्वे अर्पिताः तत् उ न-अति-एति कः-चन ।<br>एतत्-वै तत् ॥ ९ ॥</div><div class="vig-iast">yataḥ ca ud-eti sūryaḥ astam yatra ca gacchati |<br>tam devāḥ sarve arpitāḥ tat u na-ati-eti kaḥ-cana |<br>etat-vai tat || 9 ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">यतः च सूर्यः उदेति, यत्र च अस्तं गच्छति । सर्वे देवाः तम् अर्पिताः (सन्ति) । कश्चन तत् उ नात्येति । एतद् वै तत् ॥</div><div class="vig-iast">yataḥ ca sūryaḥ udeti, yatra ca astaṁ gacchati | sarve devāḥ tam arpitāḥ (santi) | kaścana tat u nātyeti | etad vai tat ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>From whom the sun rises, and into whom he goes to set — in him all the gods are fixed; no one ever goes beyond that — that indeed is this.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ज्याच्यापासून सूर्य उदय पावतो आणि ज्याच्यात तो अस्ताला जातो — त्याच्यात सर्व देव प्रतिष्ठित आहेत; त्याला कोणीही ओलांडून जात नाही — तेच हे आहे.</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Bhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>किं च। यतश्च यस्मात्प्राणादुदेति उत्तिष्ठति सूर्योऽस्तं निम्लोचनं यत्र यस्मिन्नेव च प्राणोऽहन्यहनि गच्छति तं प्राणमात्मानं देवा अग्न्यादयोऽधिदैवं वागादयश्च अध्यात्मं सर्वे विश्वे देवा इव स्थाणाविवार्पिताः संप्रवेशिताः स्थितिकाले सोऽपि ब्रह्मैव। तदेतत् सर्वात्मकं ब्रह्म तदु नात्येति नातीत्य तदात्मकतां तदन्यत्वं गच्छति कश्चन कश्चिदपि। एतद्वै तत् ।।9।।</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>“From whom” — from which prāṇa — the sun rises, comes up; “(goes) to set” — to its setting; “whither” — into which very prāṇa — he goes day after day; that prāṇa, the Self — in him all the gods — Agni and the rest in the sphere of the deities, speech and the rest in the sphere of the individual — all of them, like the Viśve-devas, are fixed as in a post, firmly set into him at the time of their abiding; he too is indeed Brahman itself. “That indeed no one transcends” — no one at all, no one whatsoever — going beyond it, leaving behind its identity with it, attains a state apart from it. “That indeed is this.”</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>“ज्याच्यापासून” — ज्या प्राणापासून — सूर्य उदय पावतो, वर येतो; “अस्ताला” — अस्ताला जाण्यासाठी; “जिथे” — ज्याच प्राणात — तो दिवसेंदिवस जातो; तो प्राण, आत्मा — त्याच्यात सर्व देव — अधिदैव क्षेत्रात अग्नी आदी, अध्यात्म क्षेत्रात वाक् आदी — सर्व, विश्वेदेवांसारखे, खुंट्यात ठोकल्यासारखे प्रतिष्ठित, त्यांच्या स्थितीच्या काळी त्याच्यात नीट बसवलेले; तोसुद्धा ब्रह्मच आहे. “त्याला कोणीही ओलांडत नाही” — कोणीच नाही, कोणीही — त्याला ओलांडून, त्याच्याशी असलेले तादात्म्य सोडून, त्याच्यापासून वेगळी अवस्था प्राप्त करत नाही. “तेच हे.”</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यतः</span>
+    <span class="word-iast">yataḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">relative pronoun, ablative (used indeclinably)</span><span class="bl-mr lang-mr">संबंधी सर्वनाम, पंचमी (अव्ययासारखे वापरलेले)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: यतश्चोदेति</span><span class="bl-mr lang-mr">या श्लोकात: यतश्चोदेति</span></div>
+  <p class="word-meaning lang-en">from whom, from which</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याच्यापासून</p>
+  <div class="word-usage">
+    <div class="deva">यतः सूर्यः उदेति सा प्राची।</div>
+    <div class="usage-iast">yataḥ sūryaḥ udeti sā prācī.</div>
+    <div class="usage-meaning lang-en">That from which the sun rises is the east.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जिथून सूर्य उगवतो ती पूर्व दिशा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उदेति</span>
+    <span class="word-iast">udeti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, present 3rd person singular (ud + √i)</span><span class="bl-mr lang-mr">क्रियापद, वर्तमानकाळ तृतीय पुरुष एकवचन (ud + √i)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: उदेति</span><span class="bl-mr lang-mr">या श्लोकात: उदेति</span></div>
+  <p class="word-meaning lang-en">rises, comes up</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उदय पावतो, वर येतो</p>
+  <div class="word-usage">
+    <div class="deva">प्रातः सूर्यः उदेति।</div>
+    <div class="usage-iast">prātaḥ sūryaḥ udeti.</div>
+    <div class="usage-meaning lang-en">In the morning the sun rises.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सकाळी सूर्य उगवतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सूर्यः</span>
+    <span class="word-iast">sūryaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, masculine, nominative singular</span><span class="bl-mr lang-mr">नाम, पुल्लिंगी, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: सूर्यो</span><span class="bl-mr lang-mr">या श्लोकात: सूर्यो</span></div>
+  <p class="word-meaning lang-en">the sun</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सूर्य</p>
+  <div class="word-usage">
+    <div class="deva">सूर्यः जगतः चक्षुः इव।</div>
+    <div class="usage-iast">sūryaḥ jagataḥ cakṣuḥ iva.</div>
+    <div class="usage-meaning lang-en">The sun is like the eye of the world.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सूर्य हा जणू जगाचा डोळा आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अस्तम्</span>
+    <span class="word-iast">astam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, neuter, accusative singular (√as, 'to set')</span><span class="bl-mr lang-mr">नाम, नपुंसकलिंगी द्वितीया एकवचन (√as, 'ठेवणे')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अस्तं</span><span class="bl-mr lang-mr">या श्लोकात: अस्तं</span></div>
+  <p class="word-meaning lang-en">to setting; the setting-place, home</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अस्ताला; अस्ताचल</p>
+  <div class="word-usage">
+    <div class="deva">सायं सूर्यः अस्तं गच्छति।</div>
+    <div class="usage-iast">sāyaṃ sūryaḥ astaṃ gacchati.</div>
+    <div class="usage-meaning lang-en">In the evening the sun goes to set.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संध्याकाळी सूर्य अस्ताला जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गच्छति</span>
+    <span class="word-iast">gacchati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, present 3rd person singular (√gam)</span><span class="bl-mr lang-mr">क्रियापद, वर्तमानकाळ तृतीय पुरुष एकवचन (√gam)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: गच्छति</span><span class="bl-mr lang-mr">या श्लोकात: गच्छति</span></div>
+  <p class="word-meaning lang-en">goes</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जातो</p>
+  <div class="word-usage">
+    <div class="deva">बालकः विद्यालयं गच्छति।</div>
+    <div class="usage-iast">bālakaḥ vidyālayaṃ gacchati.</div>
+    <div class="usage-meaning lang-en">The boy goes to school.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुलगा शाळेत जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देवाः</span>
+    <span class="word-iast">devāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, masculine, nominative plural</span><span class="bl-mr lang-mr">नाम, पुल्लिंगी, प्रथमा अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: देवाः</span><span class="bl-mr lang-mr">या श्लोकात: देवाः</span></div>
+  <p class="word-meaning lang-en">the gods</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव</p>
+  <div class="word-usage">
+    <div class="deva">देवाः स्वर्गे वसन्ति।</div>
+    <div class="usage-iast">devāḥ svarge vasanti.</div>
+    <div class="usage-meaning lang-en">The gods dwell in heaven.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देव स्वर्गात राहतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अर्पिताः</span>
+    <span class="word-iast">arpitāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">past passive participle, masculine, nominative plural (√ṛp)</span><span class="bl-mr lang-mr">भूतकालवाचक कर्मणि कृदंत, पुल्लिंगी, प्रथमा अनेकवचन (√ṛp)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अर्पिताः</span><span class="bl-mr lang-mr">या श्लोकात: अर्पिताः</span></div>
+  <p class="word-meaning lang-en">fixed, set in, entrusted</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रतिष्ठित, बसवलेले</p>
+  <div class="word-usage">
+    <div class="deva">स्तम्भे ध्वजाः अर्पिताः।</div>
+    <div class="usage-iast">stambhe dhvajāḥ arpitāḥ.</div>
+    <div class="usage-meaning lang-en">The flags are fixed on the post.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्तंभावर ध्वज लावलेले आहेत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नात्येति</span>
+    <span class="word-iast">nātyeti</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, present 3rd person singular (na + ati + √i)</span><span class="bl-mr lang-mr">क्रियापद, वर्तमानकाळ तृतीय पुरुष एकवचन (na + ati + √i)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: नात्येति</span><span class="bl-mr lang-mr">या श्लोकात: नात्येति</span></div>
+  <p class="word-meaning lang-en">does not go beyond, does not transcend</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ओलांडून जात नाही</p>
+  <div class="word-usage">
+    <div class="deva">नदी मर्यादां नात्येति।</div>
+    <div class="usage-iast">nadī maryādāṃ nātyeti.</div>
+    <div class="usage-meaning lang-en">The river does not cross its bounds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नदी आपल्या मर्यादा ओलांडत नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कश्चन</span>
+    <span class="word-iast">kaścana</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indefinite pronoun, masculine, nominative singular</span><span class="bl-mr lang-mr">अनिश्चित सर्वनाम, पुल्लिंगी, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: कश्चन</span><span class="bl-mr lang-mr">या श्लोकात: कश्चन</span></div>
+  <p class="word-meaning lang-en">no one, not anyone</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणीही (नाही)</p>
+  <div class="word-usage">
+    <div class="deva">कश्चन तं नात्येति।</div>
+    <div class="usage-iast">kaścana taṃ nātyeti.</div>
+    <div class="usage-meaning lang-en">No one goes beyond him.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोणीही त्याला ओलांडून जात नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्राणः</span>
+    <span class="word-iast">prāṇaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, masculine, nominative singular</span><span class="bl-mr lang-mr">नाम, पुल्लिंगी, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: प्राणः</span><span class="bl-mr lang-mr">या श्लोकात: प्राणः</span></div>
+  <p class="word-meaning lang-en">the prāṇa — the vital Self, Hiraṇyagarbha (from the bhāṣya)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>(भाष्यातून) प्राण — चैतन्यस्वरूप आत्मा</p>
+  <div class="word-usage">
+    <div class="deva">प्राणः सर्वेषां भूतानाम् आत्मा।</div>
+    <div class="usage-iast">prāṇaḥ sarveṣāṃ bhūtānām ātmā.</div>
+    <div class="usage-meaning lang-en">The prāṇa is the self of all beings.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राण हा सर्व भूतांचा आत्मा आहे.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The sun&#x27;s daily journey is a parable of the Self: all powers rise from it and return into it, and nothing in heaven or earth stands outside it. To see all the gods “fixed” in the one prāṇa-ātman is to end the fear that reality is fragmented — waking, dream and deep sleep all return each night to the same silent source from which they rose at dawn.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सूर्याचा दैनंदिन प्रवास हा आत्म्याचे रूपक आहे: सर्व शक्ती त्याच्यापासून उदय पावतात आणि त्याच्यातच परत जातात; स्वर्गात वा पृथ्वीवर त्याच्याबाहेर काहीही उभे नाही. सर्व देव एका प्राणात्म्यात “प्रतिष्ठित” आहेत हे पाहणे म्हणजे वास्तव खंडित आहे ही भीती संपवणे — जागृती, स्वप्न आणि सुषुप्ती दररात्री त्याच मौन स्रोताकडे परततात, जिथून ते पहाटे उदय पावले होते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Ānandagiri&#x27;s Ṭīkā</span><span class="bl-mr lang-mr">आनंदगिरींची टीका</span></div><div class="lang-en"><div class="trans-label">English</div><p>Ānandagiri explains that the prāṇa here is the sūtrātman, Hiraṇyagarbha, the thread on which all beings are strung: the sun rises from him as the eye of the cosmic person and sets back into him, as the senses withdraw into the sleeper. The post simile is deliberate — just as pegs driven into a stake cannot leave it, no god, no power, no experience can exist apart from the one Self that sustains them.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आनंदगिरी स्पष्ट करतात की येथील प्राण म्हणजे सूत्रात्मा, हिरण्यगर्भ — सर्व जीव ज्या दोऱ्यात ओवलेले आहेत तो: वैश्विक पुरुषाचा डोळा म्हणून सूर्य त्याच्यापासून उदय पावतो आणि झोपणाऱ्यात इंद्रिये विलीन होतात तसा त्याच्यात अस्ताला जातो. खुंट्याची उपमा हेतुपुरस्सर आहे — खुंट्यात ठोकलेले खिळे जसे त्याला सोडू शकत नाहीत, तसा कोणताही देव, कोणतीही शक्ती, कोणताही अनुभव त्यांना धारण करणाऱ्या एका आत्म्यापासून वेगळा अस्तित्वात राहू शकत नाही.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Advaita-vedānta reading</span><span class="bl-mr lang-mr">अद्वैत-वेदान्त वाचन</span></div><div class="lang-en"><div class="trans-label">English</div><p>The Advaita reading hears in the sun&#x27;s rising and setting the rhythm of creation and dissolution: the world emerges from Brahman each “morning” of a cosmic cycle and resolves back into it each “night.” “None goes beyond” is the Upaniṣad&#x27;s quiet refutation of all dualism — there is no second shore from which to view Brahman, because every standpoint is already fixed within it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अद्वैत वाचनात सूर्याच्या उदयास्तात सृष्टी व प्रलय यांची लय ऐकू येते: वैश्विक चक्राच्या प्रत्येक “सकाळी” जग ब्रह्मापासून उदय पावते आणि प्रत्येक “रात्री” त्याच्यात विलीन होते. “कोणीही ओलांडत नाही” हे सर्व द्वैताचे उपनिषदाने केलेले शांत खंडन आहे — ब्रह्माला पाहण्यासाठी दुसरा किनारा नाही, कारण प्रत्येक दृष्टिकोन आधीच त्याच्यात प्रतिष्ठित आहे.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sādhana perspective</span><span class="bl-mr lang-mr">साधनेचा दृष्टिकोन</span></div><div class="lang-en"><div class="trans-label">English</div><p>As practice, this mantra sanctifies the day&#x27;s rhythm. Morning rising is the Self projecting the world; night&#x27;s sleep is the world dissolving back into the Self. The sādhaka learns to mark both movements consciously — offering the day&#x27;s activities at dawn as oblations into the one fire, and withdrawing them at night — until the one who rises and the one who sets are recognized as the same unmoving witness.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>साधना म्हणून हा मंत्र दिवसाच्या लयीला पवित्र करतो. सकाळचा उदय म्हणजे आत्म्याने जगाचे प्रक्षेपण; रात्रीची झोप म्हणजे जगाचे आत्म्यात विलीन होणे. साधक दोन्ही हालचाली जाणीवपूर्वक नोंदवायला शिकतो — पहाटे दिवसाच्या क्रिया एकाच अग्नीत हवी म्हणून अर्पण करतो, आणि रात्री त्या मागे घेतो — जोपर्यंत उदय पावणारा व अस्ताला जाणारा हेच एकच अचल साक्षी आहेत हे ओळखले जात नाही.</p></div></div>
+
+
+<div class="pagenav"><a href="verse-79.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Mantra 2.1.8</span><span class="bl-mr lang-mr">मंत्र 2.1.8</span></div></a><a class="next" href="verse-81.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Mantra 2.1.10</span><span class="bl-mr lang-mr">मंत्र 2.1.10</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ सह नाववतु सह नौ भुनक्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kaṭha Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कठ उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'katha-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

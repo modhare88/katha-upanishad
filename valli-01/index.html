@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adhyāya 1, Vallī 1 — Naciketas and the Three Boons — Kaṭha Upaniṣad</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kaṭha Upaniṣad Study</span><span class="bl-mr lang-mr">कठ उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ सह नाववतु सह नौ भुनक्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kaṭha</span><span class="bl-mr lang-mr">कठ</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Adhyāya 1, Vallī 1 — Naciketas and the Three Boons</span><span class="bl-mr lang-mr">अध्याय 1, वल्ली 1 — नचिकेता आणि तीन वर</span></span>
+</div>
+<h1><span class="bl-en lang-en">Adhyāya 1, Vallī 1 — Naciketas and the Three Boons</span><span class="bl-mr lang-mr">अध्याय 1, वल्ली 1 — नचिकेता आणि तीन वर</span></h1>
+<div class="deva" style="font-size:1.4rem;color:var(--muted)">प्रथमा वल्ली</div>
+<p class="meta"><span class="bl-en lang-en">Adhyāya 1 · Vallī 1 · 29 mantras · refs 1.1.1–1.1.29 mantras</span><span class="bl-mr lang-mr">अध्याय 1 · वल्ली 1 · 29 मंत्र · संदर्भ 1.1.1–1.1.29</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>Vājaśravasa, performing the viśvajit sacrifice in which everything must be given away, gives only worn-out cows. His son Naciketas, seeing the gifts are worthless, asks again and again, &#x27;Father, to whom will you give me?&#x27; — until his father answers in anger: &#x27;To Death I give you.&#x27; The boy goes to Yama&#x27;s house, waits three nights unfed, and is granted three boons. He asks first for his father&#x27;s peace of mind, second for the fire that leads to heaven — the nāciketa fire, which Yama teaches him in full — and third, the one Yama will not answer cheaply: when a man dies, does he exist, or not? This vallī tells the story and grants the first two boons; the third becomes the whole of the teaching that follows.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सर्व काही दान करावेच लागते त्या विश्वजित् यज्ञाचे अनुष्ठान करताना वाजश्रवस केवळ जीर्ण गायी दान करतो. दाने निरुपयोगी आहेत हे पाहून त्याचा पुत्र नचिकेता पुन्हा पुन्हा विचारतो, &#x27;वडील, मला तुम्ही कोणाला देणार?&#x27; — अखेर त्याचे वडील रागाने उत्तर देतात: &#x27;मृत्यूला मी तुला देतो.&#x27; तो मुलगा यमाच्या घरी जातो, तीन रात्री उपाशी राहून प्रतीक्षा करतो आणि त्याला तीन वर मिळतात. पहिल्या वराने तो वडिलांच्या मनाची शांती मागतो, दुसऱ्याने स्वर्गाकडे नेणारा अग्नी — नाचिकेत अग्नी, जो यम त्याला संपूर्ण शिकवतो — आणि तिसरा, ज्याचे उत्तर यम सहजासहजी देणार नाही: माणूस मेला की तो असतो, की नसतो? ही वल्ली कथा सांगते आणि पहिले दोन वर देते; तिसरा वर म्हणजेच पुढील सर्व उपदेशाचा विषय होतो.</p></div>
+<ul class="themes lang-en"><li>The viśvajit sacrifice and the worthless gifts</li><li>Naciketas given to Death (Mṛtyu/Yama)</li><li>Three nights unfed at Yama&#x27;s door</li><li>The three boons (vara-traya)</li><li>Boon 1: the father&#x27;s appeasement</li><li>Boon 2: the nāciketa fire and the threefold Nāciketa</li><li>Boon 3 posed: does a man exist after death?</li></ul><ul class="themes lang-mr"><li>विश्वजित् यज्ञ आणि निरुपयोगी दाने</li><li>मृत्यूला (मृत्यु/यम) दिलेला नचिकेता</li><li>यमाच्या दारात उपाशी घालवलेल्या तीन रात्री</li><li>तीन वर (वरत्रय)</li><li>वर 1: वडिलांच्या मनाची शांती</li><li>वर 2: नाचिकेत अग्नी आणि त्रिविध नाचिकेत</li><li>वर 3 मांडला: मृत्यूनंतर माणूस असतो का?</li></ul>
+<form class="goto" data-pat="verse-{k}.html" data-max="29"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">mantra</span><span class="bl-mr lang-mr">मंत्र</span> <input name="k" type="number" min="1" max="29" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="bl-en lang-en">Mantras</span><span class="bl-mr lang-mr">मंत्र</span></h2>
+
+<a class="verse-link" href="verse-1.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.1</span><span class="bl-mr lang-mr">मंत्र 1.1.1</span></span>
+  <span><span class="deva verse-first">ॐ उशन् ह वै वाजश्रवसः सर्ववेदसं ददौ । तस्य ह नचिकेता नाम पुत्र आस ॥</span></span>
+</a>
+<a class="verse-link" href="verse-2.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.2</span><span class="bl-mr lang-mr">मंत्र 1.1.2</span></span>
+  <span><span class="deva verse-first">तँ ह कुमारँ सन्तं दक्षिणासु नीयमानासु श्रद्धाविवेश सोऽमन्यत ॥ २ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-3.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.3</span><span class="bl-mr lang-mr">मंत्र 1.1.3</span></span>
+  <span><span class="deva verse-first">पीतोदका जग्धतृणा दुग्धदोहा निरिन्द्रियाः । अनन्दा नाम ते लोकास्तान् स गच्छति ता ददत् ॥ ३</span></span>
+</a>
+<a class="verse-link" href="verse-4.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.4</span><span class="bl-mr lang-mr">मंत्र 1.1.4</span></span>
+  <span><span class="deva verse-first">स होवाच पितरं तत कस्मै मां दास्यसीति । द्वितीयं तृतीयं तँ होवाच मृत्यवे त्वा ददामीति ॥ ४ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-5.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.5</span><span class="bl-mr lang-mr">मंत्र 1.1.5</span></span>
+  <span><span class="deva verse-first">बहूनामेमि प्रथमो बहूनामेमि मध्यमः । किँ स्विद्यमस्य कर्तव्यं यन्मयाऽद्य करिष्यति ॥ ५ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-6.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.6</span><span class="bl-mr lang-mr">मंत्र 1.1.6</span></span>
+  <span><span class="deva verse-first">अनुपश्य यथा पूर्वे प्रतिपश्य तथाऽपरे । सस्यमिव मर्त्यः पच्यते सस्यमिवाजायते पुनः ॥ ६ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-7.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.7</span><span class="bl-mr lang-mr">मंत्र 1.1.7</span></span>
+  <span><span class="deva verse-first">वैश्वानरः प्रविशत्यतिथिर्ब्राह्मणो गृहान् । तस्यैताँ शान्तिं कुर्वन्ति हर वैवस्वतोदकम् ॥ ७ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-8.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.8</span><span class="bl-mr lang-mr">मंत्र 1.1.8</span></span>
+  <span><span class="deva verse-first">आशाप्रतीक्षे संगतँ सूनृतां चेष्टापूर्ते पुत्रपशूँश्च सर्वान् । एतद्वृङ्क्ते पुरुषस्याल्पमेधसो यस्यानश्नन्वसति ब्राह्मणो गृहे ॥ ८ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-9.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.9</span><span class="bl-mr lang-mr">मंत्र 1.1.9</span></span>
+  <span><span class="deva verse-first">तिस्रो रात्रीर्यदवात्सीर्गृहे मे- ऽनश्नन् ब्रह्मन्नतिथिर्नमस्यः । नमस्तेऽस्तु ब्रह्मन् स्वस्ति मेऽस्तु तस्मात्प्रति त्रीन्वरान्वृणीष्व ॥ ९ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-10.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.10</span><span class="bl-mr lang-mr">मंत्र 1.1.10</span></span>
+  <span><span class="deva verse-first">शान्तसंकल्पः सुमना यथा स्याद् वीतमन्युर्गौतमो माऽभि मृत्यो ।</span></span>
+</a>
+<a class="verse-link" href="verse-11.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.11</span><span class="bl-mr lang-mr">मंत्र 1.1.11</span></span>
+  <span><span class="deva verse-first">यथा पुरस्ताद् भविता प्रतीत औद्दालकिरारुणिर्मत्प्रसृष्टः ।</span></span>
+</a>
+<a class="verse-link" href="verse-12.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.12</span><span class="bl-mr lang-mr">मंत्र 1.1.12</span></span>
+  <span><span class="deva verse-first">स्वर्गे लोके न भयं किंचनास्ति न तत्र त्वं न जरया बिभेति ।</span></span>
+</a>
+<a class="verse-link" href="verse-13.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.13</span><span class="bl-mr lang-mr">मंत्र 1.1.13</span></span>
+  <span><span class="deva verse-first">स त्वमग्निँ स्वर्ग्यमध्येषि मृत्यो प्रब्रूहि त्वँ श्रद्दधानाय मह्यम् । स्वर्गलोका अमृतत्वं भजन्त एतद् द्वितीयेन वृणे वरेण ॥ १३ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-14.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.14</span><span class="bl-mr lang-mr">मंत्र 1.1.14</span></span>
+  <span><span class="deva verse-first">प्र ते ब्रवीमि तदु मे निबोध स्वर्ग्यमग्निं नचिकेतः प्रजानन् । अनन्तलोकाप्तिमथो प्रतिष्ठां विद्धि त्वमेतं निहितं गुहायाम् ॥ १४ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-15.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.15</span><span class="bl-mr lang-mr">मंत्र 1.1.15</span></span>
+  <span><span class="deva verse-first">लोकादिमग्निं तमुवाच तस्मै या इष्टका यावतीर्वा यथा वा । स चापि तत्प्रत्यवदद्यथोक्तं अथास्य मृत्युः पुनरेवाह तुष्टः ॥ १५ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-16.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.16</span><span class="bl-mr lang-mr">मंत्र 1.1.16</span></span>
+  <span><span class="deva verse-first">तमब्रवीत् प्रीयमाणो महात्मा वरं तवेहाद्य ददामि भूयः । तवैव नाम्ना भविताऽयमग्निः सृङ्कां चेमामनेकरूपां गृहाण ॥ १६ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-17.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.17</span><span class="bl-mr lang-mr">मंत्र 1.1.17</span></span>
+  <span><span class="deva verse-first">त्रिणाचिकेतस्त्रिभिरेत्य सन्धिं त्रिकर्मकृत्तरति जन्ममृत्यू । ब्रह्मजज्ञं देवमीड्यं विदित्वा निचाय्येमाँ शान्तिमत्यन्तमेति ॥ १७ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-18.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.18</span><span class="bl-mr lang-mr">मंत्र 1.1.18</span></span>
+  <span><span class="deva verse-first">त्रिणाचिकेतस्त्रयमेतद्विदित्वा य एवं विद्वाँश्चिनुते नाचिकेतम् । स मृत्युपाशान् पुरतः प्रणोद्य शोकातिगो मोदते स्वर्गलोके ॥ १८ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-19.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.19</span><span class="bl-mr lang-mr">मंत्र 1.1.19</span></span>
+  <span><span class="deva verse-first">एष तेऽग्निर्नचिकेतः स्वर्ग्यो यमवृणीथा द्वितीयेन वरेण । एतमग्निं तवैव प्रवक्ष्यन्ति जनासः तृतीयं वरं नचिकेतो वृणीष्व ॥ १९ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-20.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.20</span><span class="bl-mr lang-mr">मंत्र 1.1.20</span></span>
+  <span><span class="deva verse-first">येयं प्रेते विचिकित्सा मनुष्येऽस्तीत्येके नायमस्तीति चैके । एतद्विद्यामनुशिष्टस्त्वयाऽहं वराणामेष वरस्तृतीयः ॥ २० ॥</span></span>
+</a>
+<a class="verse-link" href="verse-21.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.21</span><span class="bl-mr lang-mr">मंत्र 1.1.21</span></span>
+  <span><span class="deva verse-first">देवैरत्रापि विचिकित्सितं पुरा न हि सुविज्ञेयमणुरेष धर्मः । अन्यं वरं नचिकेतो वृणीष्व मा मोपरोत्सीरति मा सृजैनम् ॥ २१ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-22.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.22</span><span class="bl-mr lang-mr">मंत्र 1.1.22</span></span>
+  <span><span class="deva verse-first">देवैरत्रापि विचिकित्सितं किल त्वं च मृत्यो यन्न सुज्ञेयमात्थ । वक्ता चास्य त्वादृगन्यो न लभ्यो नान्यो वरस्तुल्य एतस्य कश्चित् ॥ २२ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-23.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.23</span><span class="bl-mr lang-mr">मंत्र 1.1.23</span></span>
+  <span><span class="deva verse-first">शतायुषः पुत्रपौत्रान्वृणीष्वा बहून्पशून् हस्तिहिरण्यमश्वान् । भूमेर्महदायतनं वृणीष्व स्वयं च जीव शरदो यावदिच्छसि ॥ २३ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-24.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.24</span><span class="bl-mr lang-mr">मंत्र 1.1.24</span></span>
+  <span><span class="deva verse-first">एतत्तुल्यं यदि मन्यसे वरं वृणीष्व वित्तं चिरजीविकां च । महाभूमौ नचिकेतस्त्वमेधि कामानां त्वा कामभाजं करोमि ॥ २४ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-25.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.25</span><span class="bl-mr lang-mr">मंत्र 1.1.25</span></span>
+  <span><span class="deva verse-first">ये ये कामा दुर्लभा मर्त्यलोके सर्वान् कामाँश्छन्दतः प्रार्थयस्व । इमा रामाः सरथाः सतूर्या न हीदृशा लम्भनीया मनुष्यैः । आभिर्मत्प्रत्ताभिः परिचारयस्व नचिकेतो मरणं माऽनुप्राक्षीः ॥ २५ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-26.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.26</span><span class="bl-mr lang-mr">मंत्र 1.1.26</span></span>
+  <span><span class="deva verse-first">श्वोभावा मर्त्यस्य यदन्तकैतत् सर्वेंद्रियाणां जरयंति तेजः । अपि सर्वं जीवितमल्पमेव तवैव वाहास्तव नृत्यगीते ॥ २६ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-27.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.27</span><span class="bl-mr lang-mr">मंत्र 1.1.27</span></span>
+  <span><span class="deva verse-first">न वित्तेन तर्पणीयो मनुष्यो लप्स्यामहे वित्तमद्राक्ष्म चेत्त्वा । जीविष्यामो यावदीशिष्यसि त्वं वरस्तु मे वरणीयः स एव ॥ २७ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-28.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.28</span><span class="bl-mr lang-mr">मंत्र 1.1.28</span></span>
+  <span><span class="deva verse-first">अजीर्यताममृतानामुपेत्य जीर्यन्मर्त्यः क्वधःस्थः प्रजानन् । अभिध्यायन् वर्णरतिप्रमोदान् अतिदीर्घे जीविते को रमेत ॥ २८ ॥</span></span>
+</a>
+<a class="verse-link" href="verse-29.html">
+  <span class="verse-num"><span class="bl-en lang-en">Mantra 1.1.29</span><span class="bl-mr lang-mr">मंत्र 1.1.29</span></span>
+  <span><span class="deva verse-first">यस्मिन्निदं विचिकित्सन्ति मृत्यो यत्साम्पराये महति ब्रूहि नस्तत् । योऽयं वरो गूढमनुप्रविष्टो नान्यं तस्मान्नचिकेता वृणीते ॥ २९ ॥</span></span>
+</a>
+<div class="pagenav"><a href="../index.html"><div class="lbl"><span class="bl-en lang-en">← Back</span><span class="bl-mr lang-mr">← मागे</span></div><div><span class="bl-en lang-en">Kaṭha library</span><span class="bl-mr lang-mr">कठ उपनिषद ग्रंथालय</span></div></a><a class="next" href="../valli-02/index.html"><div class="lbl"><span class="bl-en lang-en">Next vallī →</span><span class="bl-mr lang-mr">पुढील वल्ली →</span></div><div><span class="bl-en lang-en">Adhyāya 1, Vallī 2 — Śreyas and Preyas: the Good and the Pleasant</span><span class="bl-mr lang-mr">अध्याय 1, वल्ली 2 — श्रेयस आणि प्रेयस: कल्याणकारक आणि सुखकारक</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ सह नाववतु सह नौ भुनक्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kaṭha Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कठ उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'katha-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10);
+if(!k||k<1||k>m){f.k.setCustomValidity('1–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

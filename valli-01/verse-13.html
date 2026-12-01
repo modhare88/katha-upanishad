@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kaṭha 1.1.13 — Adhyāya 1, Vallī 1 — Naciketas and the Three Boons: “स त्वमग्निँ स्वर्ग्यमध्येषि मृत्यो प्रब्रूहि त्वँ श्रद्दधानाय मह्यम् । स्वर्गलोका अमृतत्वं भजन्त…” — English and Marathi translation, word-by-word analysis and commentary. Kaṭha Upaniṣad Study.">
+<title>Kaṭha 1.1.13 — Adhyāya 1, Vallī 1 — Naciketas and the Three Boons</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kaṭha Upaniṣad Study</span><span class="bl-mr lang-mr">कठ उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ सह नाववतु सह नौ भुनक्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kaṭha</span><span class="bl-mr lang-mr">कठ</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Adhyāya 1, Vallī 1 — Naciketas and the Three Boons</span><span class="bl-mr lang-mr">अध्याय 1, वल्ली 1 — नचिकेता आणि तीन वर</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mantra 1.1.13</span><span class="bl-mr lang-mr">मंत्र 1.1.13</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mantra 1.1.13</span><span class="bl-mr lang-mr">मंत्र 1.1.13</span></h1>
+<p class="meta"><span class="bl-en lang-en">Adhyāya 1, Vallī 1 — Naciketas and the Three Boons · प्रथमा वल्ली · Mantra 13 of 120</span><span class="bl-mr lang-mr">अध्याय 1, वल्ली 1 — नचिकेता आणि तीन वर · प्रथमा वल्ली · मंत्र 13 / 120</span></p>
+<p class="chandas"><span class="bl-en lang-en">Form · padya (verse) · Triṣṭubh — pādas of 11 syllables (counted from the received text)</span><span class="bl-mr lang-mr">रूप · पद्य · त्रिष्टुभ् — 11 अक्षरांचे पाद (प्राप्त पाठावरून मोजलेले)</span></p>
+<div class="speaker"><span class="deva">नचिकेताः</span> <span class="bl-en lang-en">· Naciketas</span><span class="bl-mr lang-mr">· नचिकेता</span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">स त्वमग्निँ स्वर्ग्यमध्येषि मृत्यो प्रब्रूहि त्वँ श्रद्दधानाय मह्यम् । स्वर्गलोका अमृतत्वं भजन्त एतद् द्वितीयेन वृणे वरेण ॥ १३ ॥</div>
+  <div class="verse-iast">sa tvam agniṁ svargyam adhyeṣi mṛtyo prabruhi tvaṁ śraddadhānāya mahyam | svargalokā amṛtatvaṁ bhajanta etad dvitīyena vṛṇe vareṇa || 13 ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">सः त्वम् अग्निम् स्वर्ग्यम् अध्येषि मृत्यो प्रब्रूहि त्वम् श्रद्दधानाय मह्यम् स्वर्ग-लोकाः अमृत-त्वम् भजन्ते एतत् द्वितीयेन वृणे वरेण</div><div class="vig-iast">saḥ tvam agnim svargyam adhyeṣi mṛtyo prabrūhi tvam śraddadhānāya mahyam svarga-lokāḥ amṛta-tvam bhajante etat dvitīyena vṛṇe vareṇa</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">मृत्यो, सः त्वं स्वर्ग्यम् अग्निम् अध्येषि । त्वं श्रद्दधानाय मह्यं (तम्) प्रब्रूहि । स्वर्गलोकाः अमृतत्वं भजन्ते । एतत् द्वितीयेन वरेण वृणे ॥</div><div class="vig-iast">mṛtyo, saḥ tvaṃ svargyam agnim adhyeṣi | tvaṃ śraddadhānāya mahyaṃ (tam) prabrūhi | svargalokāḥ amṛtatvaṃ bhajante | etat dvitīyena vareṇa vṛṇe ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>O Death, you well know that fire which wins heaven — declare it to me, for I am full of faith. The dwellers of heaven attain deathlessness; this I choose as my second boon.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हे मृत्यो, स्वर्ग मिळवून देणारा तो अग्नी तुला चांगला ठाऊक आहे — श्रद्धेने भरलेल्या मला तो सांग. ज्यांचा लोक स्वर्ग आहे ते अमृतत्व (अमरता) प्राप्त करतात; हे मी दुसऱ्या वराने मागतो.</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Bhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>एवं गुणविशिष्टस्य स्वर्गलोकस्य प्राप्तिसाधनभूतमग्निं स त्वं मृत्युरध्येषि स्मरसि जानासि इत्यर्थः, हे मृत्यो यतस्त्वं प्रब्रूहि कथय श्रद्दधानाय श्रद्धावते मह्यं स्वर्गार्थिने; येनाग्निना चितेन स्वर्गलोकाः स्वर्गो लोको येषां ते स्वर्गलोकाः यजमाना अमृतत्वम् अमरताम् देवत्वं भजन्ते प्राप्नुवन्ति। तदेतदग्निविज्ञानं द्वितीयेन वरेण वृणे ।।13।।</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>Of that heaven endowed with the qualities just described, you — O Death — remember and know the fire that is the means to its attainment; that is the sense. O Death, since you know it, declare it — tell it forth — to me who am full of faith, who am desirous of heaven: that fire by which, when duly built up, the dwellers of heaven — those sacrificers whose world is heaven — attain deathlessness, immortality, godhood. This science of the fire I choose with the second boon.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अशा गुणांनी युक्त असलेल्या स्वर्गलोकाच्या प्राप्तीचे साधन असलेला अग्नी — हे मृत्यो, तू त्याचे स्मरण करतोस, त्याला जाणतोस, हा अर्थ. हे मृत्यो, तू जाणतोस म्हणून श्रद्धावान, स्वर्गाची इच्छा करणारा अशा मला तो सांग, कथन कर : ज्या अग्नीने, योग्य रीतीने चिती बांधल्यावर, स्वर्गलोक — ज्यांचा लोक स्वर्ग आहे असे ते यजमान — अमृतत्व, अमरता, देवत्व प्राप्त करतात. ते हे अग्निविज्ञान मी दुसऱ्या वराने मागतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सः</span>
+    <span class="word-iast">saḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun, masculine, nominative singular</span><span class="bl-mr lang-mr">सर्वनाम, पुल्लिंगी, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स</span><span class="bl-mr lang-mr">या श्लोकात: स</span></div>
+  <p class="word-meaning lang-en">that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो</p>
+  <div class="word-usage">
+    <div class="deva">स बालः गुरुम् उपगच्छति।</div>
+    <div class="usage-iast">sa bālaḥ gurum upagacchati.</div>
+    <div class="usage-meaning lang-en">That boy approaches the teacher.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो मुलगा गुरूकडे जातो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्वम्</span>
+    <span class="word-iast">tvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun, 2nd person, nominative singular</span><span class="bl-mr lang-mr">सर्वनाम, द्वितीय पुरुष, प्रथमा एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: त्वम्</span><span class="bl-mr lang-mr">या श्लोकात: त्वम्</span></div>
+  <p class="word-meaning lang-en">you</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू</p>
+  <div class="word-usage">
+    <div class="deva">त्वं सत्यं वदसि।</div>
+    <div class="usage-iast">tvaṁ satyaṁ vadasi.</div>
+    <div class="usage-meaning lang-en">You speak the truth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू सत्य बोलतोस.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अग्निम्</span>
+    <span class="word-iast">agnim</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, masculine, accusative singular (agni)</span><span class="bl-mr lang-mr">नाम, पुल्लिंगी, द्वितीया एकवचन (agni)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अग्निँ</span><span class="bl-mr lang-mr">या श्लोकात: अग्निँ</span></div>
+  <p class="word-meaning lang-en">the fire (of the Naciketa rite)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अग्नी (नाचिकेत यज्ञाचा)</p>
+  <div class="word-usage">
+    <div class="deva">यजमानः अग्निं चिनोति।</div>
+    <div class="usage-iast">yajamānaḥ agniṁ cinoti.</div>
+    <div class="usage-meaning lang-en">The sacrificer builds up the fire-altar.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>यजमान अग्नीची चिती रचतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वर्ग्यम्</span>
+    <span class="word-iast">svargyam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective, masculine, accusative singular</span><span class="bl-mr lang-mr">विशेषण, पुल्लिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स्वर्ग्यम्</span><span class="bl-mr lang-mr">या श्लोकात: स्वर्ग्यम्</span></div>
+  <p class="word-meaning lang-en">leading to heaven, heaven-winning</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वर्गाला नेणारा</p>
+  <div class="word-usage">
+    <div class="deva">स्वर्ग्यं कर्म आचरति धीरः।</div>
+    <div class="usage-iast">svargyaṁ karma ācarati dhīraḥ.</div>
+    <div class="usage-meaning lang-en">The wise man performs action that leads to heaven.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्ञानी माणूस स्वर्गाला नेणारे कर्म करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अध्येषि</span>
+    <span class="word-iast">adhyeṣi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, 2nd person singular present (adhi + i, &#x27;to know, remember&#x27;)</span><span class="bl-mr lang-mr">क्रियापद, द्वितीय पुरुष एकवचन वर्तमानकाळ (adhi +, 'जाणणे, स्मरणे')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अध्येषि</span><span class="bl-mr lang-mr">या श्लोकात: अध्येषि</span></div>
+  <p class="word-meaning lang-en">you know, you remember</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तू जाणतोस, तू स्मरतोस</p>
+  <div class="word-usage">
+    <div class="deva">त्वं वेदार्थम् अध्येषि।</div>
+    <div class="usage-iast">tvaṁ vedārtham adhyeṣi.</div>
+    <div class="usage-meaning lang-en">You know the meaning of the Veda.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुला वेदाचा अर्थ ठाऊक आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मृत्यो</span>
+    <span class="word-iast">mṛtyo</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, masculine, vocative singular (mṛtyu)</span><span class="bl-mr lang-mr">नाम, पुल्लिंगी, संबोधन एकवचन (mṛtyu)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मृत्यो</span><span class="bl-mr lang-mr">या श्लोकात: मृत्यो</span></div>
+  <p class="word-meaning lang-en">O Death (Yama)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे मृत्यो (यमा)</p>
+  <div class="word-usage">
+    <div class="deva">हे मृत्यो, मां पाहि।</div>
+    <div class="usage-iast">he mṛtyo, māṁ pāhi.</div>
+    <div class="usage-meaning lang-en">O Death, protect me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे मृत्यो, माझे रक्षण कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रब्रूहि</span>
+    <span class="word-iast">prabrūhi</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, 2nd person singular imperative (pra + brū)</span><span class="bl-mr lang-mr">क्रियापद, द्वितीय पुरुष एकवचन आज्ञार्थ (pra + brū)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: प्रब्रूहि</span><span class="bl-mr lang-mr">या श्लोकात: प्रब्रूहि</span></div>
+  <p class="word-meaning lang-en">declare, tell forth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सांग, कथन कर</p>
+  <div class="word-usage">
+    <div class="deva">गुरो, तत्त्वं मे प्रब्रूहि।</div>
+    <div class="usage-iast">guro, tattvaṁ me prabrūhi.</div>
+    <div class="usage-meaning lang-en">O teacher, declare the truth to me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे गुरो, मला तत्त्व सांग.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">श्रद्दधानाय</span>
+    <span class="word-iast">śraddadhānāya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">present participle, masculine, dative singular (śrad + dhā)</span><span class="bl-mr lang-mr">वर्तमानकालवाचक कृदंत, पुल्लिंगी, चतुर्थी एकवचन (śrad + dhā)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: श्रद्दधानाय</span><span class="bl-mr lang-mr">या श्लोकात: श्रद्दधानाय</span></div>
+  <p class="word-meaning lang-en">to one full of faith</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>श्रद्धावानाला</p>
+  <div class="word-usage">
+    <div class="deva">श्रद्दधानाय शिष्याय गुरुर्ज्ञानं ददाति।</div>
+    <div class="usage-iast">śraddadhānāya śiṣyāya gurur jñānaṁ dadāti.</div>
+    <div class="usage-meaning lang-en">The teacher gives knowledge to the faithful pupil.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरु श्रद्धावान शिष्याला ज्ञान देतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मह्यम्</span>
+    <span class="word-iast">mahyam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun, 1st person, dative singular</span><span class="bl-mr lang-mr">सर्वनाम, प्रथम पुरुष, चतुर्थी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: मह्यम्</span><span class="bl-mr lang-mr">या श्लोकात: मह्यम्</span></div>
+  <p class="word-meaning lang-en">to me</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला</p>
+  <div class="word-usage">
+    <div class="deva">मह्यं वरं देहि।</div>
+    <div class="usage-iast">mahyaṁ varaṁ dehi.</div>
+    <div class="usage-meaning lang-en">Grant me a boon.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला वर दे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">स्वर्गलोकाः</span>
+    <span class="word-iast">svargalokāḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">compound noun, masculine, nominative plural</span><span class="bl-mr lang-mr">समास नाम, पुल्लिंगी, प्रथमा अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: स्वर्गलोकाः</span><span class="bl-mr lang-mr">या श्लोकात: स्वर्गलोकाः</span></div>
+  <p class="word-meaning lang-en">the dwellers of heaven</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वर्गात राहणारे</p>
+  <div class="word-usage">
+    <div class="deva">स्वर्गलोकाः पुण्येन मोदन्ते।</div>
+    <div class="usage-iast">svargalokāḥ puṇyena modante.</div>
+    <div class="usage-meaning lang-en">The dwellers of heaven rejoice through merit.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वर्गात राहणारे पुण्यामुळे आनंदित होतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अमृतत्वम्</span>
+    <span class="word-iast">amṛtatvam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, neuter, accusative singular</span><span class="bl-mr lang-mr">नाम, नपुंसकलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अमृतत्वम्</span><span class="bl-mr lang-mr">या श्लोकात: अमृतत्वम्</span></div>
+  <p class="word-meaning lang-en">deathlessness, immortality</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अमरता</p>
+  <div class="word-usage">
+    <div class="deva">योगी अमृतत्वं वाञ्छति।</div>
+    <div class="usage-iast">yogī amṛtatvaṁ vāñchati.</div>
+    <div class="usage-meaning lang-en">The yogin longs for deathlessness.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगी अमरतेची इच्छा करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भजन्ते</span>
+    <span class="word-iast">bhajante</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, 3rd person plural present middle (bhaj)</span><span class="bl-mr lang-mr">क्रियापद, तृतीय पुरुष अनेकवचन वर्तमानकाळ आत्मनेपदी (bhaj)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भजन्त</span><span class="bl-mr lang-mr">या श्लोकात: भजन्त</span></div>
+  <p class="word-meaning lang-en">they attain, they enjoy</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते प्राप्त करतात</p>
+  <div class="word-usage">
+    <div class="deva">सुकृतिनः फलं भजन्ते।</div>
+    <div class="usage-iast">sukṛtinaḥ phalaṁ bhajante.</div>
+    <div class="usage-meaning lang-en">The virtuous attain the fruit.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पुण्यवान लोक फळ प्राप्त करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">द्वितीयेन</span>
+    <span class="word-iast">dvitīyena</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">ordinal adjective, masculine/neuter, instrumental singular</span><span class="bl-mr lang-mr">क्रमवाचक विशेषण, पुल्लिंगी/नपुंसकलिंगी, तृतीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: द्वितीयेन</span><span class="bl-mr lang-mr">या श्लोकात: द्वितीयेन</span></div>
+  <p class="word-meaning lang-en">with the second</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुसऱ्याने</p>
+  <div class="word-usage">
+    <div class="deva">द्वितीयेन वरेण अग्निं वृणीते।</div>
+    <div class="usage-iast">dvitīyena vareṇa agniṁ vṛṇīte.</div>
+    <div class="usage-meaning lang-en">With the second boon he chooses the fire.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुसऱ्या वराने तो अग्नी मागतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वृणे</span>
+    <span class="word-iast">vṛṇe</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, 1st person singular present middle (vṛ, &#x27;to choose&#x27;)</span><span class="bl-mr lang-mr">क्रियापद, प्रथम पुरुष एकवचन वर्तमानकाळ आत्मनेपदी (vṛ, 'निवडणे')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वृणे</span><span class="bl-mr lang-mr">या श्लोकात: वृणे</span></div>
+  <p class="word-meaning lang-en">I choose</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी निवडतो, मागतो</p>
+  <div class="word-usage">
+    <div class="deva">अहं श्रेयः वृणे न प्रेयः।</div>
+    <div class="usage-iast">ahaṁ śreyaḥ vṛṇe na preyaḥ.</div>
+    <div class="usage-meaning lang-en">I choose the good, not the pleasant.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी श्रेय निवडतो, प्रेय नव्हे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वरेण</span>
+    <span class="word-iast">vareṇa</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, masculine, instrumental singular (vara)</span><span class="bl-mr lang-mr">नाम, पुल्लिंगी, तृतीया एकवचन (vara)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वरेण</span><span class="bl-mr lang-mr">या श्लोकात: वरेण</span></div>
+  <p class="word-meaning lang-en">with the boon</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वराने</p>
+  <div class="word-usage">
+    <div class="deva">वरेण तुष्टः अभवत् कुमारः।</div>
+    <div class="usage-iast">vareṇa tuṣṭaḥ abhavat kumāraḥ.</div>
+    <div class="usage-meaning lang-en">The boy was pleased with the boon.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वराने तो कुमार संतुष्ट झाला.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Naciketas does not ask for heaven itself — he asks for the knowledge of the fire that leads there. Śaṅkara underlines the posture: śraddhā, a trust that makes the pupil fit to receive, and a turning from craving results to mastering means. The second boon is thus not a gift but a science: something to be learned, practised, and embodied.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>नचिकेता स्वर्गच मागत नाही — तर तेथे नेणाऱ्या अग्नीचे ज्ञान मागतो. शंकराचार्य वृत्ती अधोरेखित करतात : श्रद्धा — शिष्याला ग्रहणयोग्य बनवणारा विश्वास — आणि फळाच्या तृष्णेकडून साधनाच्या प्रभुत्वाकडे वळण. दुसरा वर ही त्यामुळे भेट नाही, तर विद्या आहे : शिकावी, आचरावी आणि अंगी बाणवावी अशी.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Ānandagiri&#x27;s Ṭīkā</span><span class="bl-mr lang-mr">आनंदगिरींची टीका</span></div><div class="lang-en"><div class="trans-label">English</div><p>The Ṭīkā lingers on &#x27;adhyeṣi&#x27; — Yama does not merely know the fire, he remembers it, holding it present as one holds a familiar thing. &#x27;Prabruhi&#x27; is thus not a request for new information but for a transmission from living memory. And &#x27;śraddadhānāya&#x27; sets the adhikāra: faith here is not blind belief but the settled conviction that the Vedic word discloses what the senses cannot reach, without which even a true teaching falls on deaf ears.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टीका &#x27;अध्येषि&#x27;वर थांबते — यमाला अग्नी फक्त माहीत नाही, तर तो त्याचे स्मरण करतो, परिचित वस्तूप्रमाणे तो त्याच्यासमोर धरतो. त्यामुळे &#x27;प्रब्रूहि&#x27; ही नवीन माहितीची मागणी नसून जिवंत स्मृतीतून होणाऱ्या संप्रेषणाची मागणी आहे. आणि &#x27;श्रद्धधानाय&#x27;ने अधिकार ठरतो : येथील श्रद्धा म्हणजे आंधळा विश्वास नव्हे, तर वेदवचन इंद्रियांना न गवसणारे प्रकट करते ही स्थिर निष्ठा; तिच्याशिवाय खरे शिकवणही बहिऱ्या कानावर पडते.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Advaita-vedānta reading</span><span class="bl-mr lang-mr">अद्वैत-वेदान्त वाचन</span></div><div class="lang-en"><div class="trans-label">English</div><p>Read through the Advaita lens, the &#x27;fire&#x27; Naciketas seeks is already more than ritual. Śaṅkara&#x27;s gloss — agni-vijñāna, the science of the fire — shifts the weight from the act to the knowing. Heaven here stands for every exalted but still conditioned fruit; the verse quietly prepares the seeker for the third boon, where even heaven will be seen as too small.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>अद्वैताच्या दृष्टीने वाचल्यास नचिकेत्याने मागितलेला &#x27;अग्नी&#x27; हा केवळ कर्मकांडापेक्षा अधिकच आहे. शंकरांची व्याख्या — अग्निविज्ञान, अग्नीचे शास्त्र — भर कर्मावरून ज्ञानावर सरकवते. येथे स्वर्ग म्हणजे प्रत्येक उन्नत पण तरीही सापेक्ष फळ; हा श्लोक साधकाला तिसऱ्या वरासाठी हळूच तयार करतो, जेथे स्वर्गही लहान वाटेल.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sādhana perspective</span><span class="bl-mr lang-mr">साधनेचा दृष्टिकोन</span></div><div class="lang-en"><div class="trans-label">English</div><p>For the practitioner, this mantra is a template for asking. Naciketas names exactly what he wants — not vague blessings but a definite vidyā — and he first establishes his fitness: &#x27;I am full of faith.&#x27; Sādhana begins with such precision: know what you seek, and make yourself the kind of vessel that can receive it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>साधकासाठी हा मंत्र मागण्याचा आदर्श आहे. नचिकेता नेमके काय हवे ते नावाने सांगतो — अस्पष्ट आशीर्वाद नव्हे, तर निश्चित विद्या — आणि आधी आपली योग्यता सिद्ध करतो : &#x27;मी श्रद्धेने भरलेला आहे.&#x27; साधना अशा नेमकेपणाने सुरू होते : काय शोधतोस ते जाण, आणि ते ग्रहण करू शकेल असे पात्र स्वतःला बनव.</p></div></div>
+
+
+<div class="pagenav"><a href="verse-12.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Mantra 1.1.12</span><span class="bl-mr lang-mr">मंत्र 1.1.12</span></div></a><a class="next" href="verse-14.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Mantra 1.1.14</span><span class="bl-mr lang-mr">मंत्र 1.1.14</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ सह नाववतु सह नौ भुनक्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kaṭha Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कठ उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'katha-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

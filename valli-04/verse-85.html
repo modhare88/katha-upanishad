@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kaṭha 2.1.14 — Adhyāya 2, Vallī 1 — The Inward Turn: “यथोदकं दुर्गे वृष्टं पर्वतेषु विधावति । एवं धर्मान् पृथक् पश्यंस्तानेवानुविधावति ॥ १४ ॥” — English and Marathi translation, word-by-word analysis and commentary. Kaṭha Upaniṣad Study.">
+<title>Kaṭha 2.1.14 — Adhyāya 2, Vallī 1 — The Inward Turn</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kaṭha Upaniṣad Study</span><span class="bl-mr lang-mr">कठ उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ सह नाववतु सह नौ भुनक्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kaṭha</span><span class="bl-mr lang-mr">कठ</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Adhyāya 2, Vallī 1 — The Inward Turn</span><span class="bl-mr lang-mr">अध्याय 2, वल्ली 1 — अंतर्मुखता</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mantra 2.1.14</span><span class="bl-mr lang-mr">मंत्र 2.1.14</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mantra 2.1.14</span><span class="bl-mr lang-mr">मंत्र 2.1.14</span></h1>
+<p class="meta"><span class="bl-en lang-en">Adhyāya 2, Vallī 1 — The Inward Turn · चतुर्थी वल्ली · Mantra 85 of 120</span><span class="bl-mr lang-mr">अध्याय 2, वल्ली 1 — अंतर्मुखता · चतुर्थी वल्ली · मंत्र 85 / 120</span></p>
+<p class="chandas"><span class="bl-en lang-en">Form · padya (verse) · Anuṣṭubh (śloka) — four pādas of 8 syllables (counted from the received text)</span><span class="bl-mr lang-mr">रूप · पद्य · अनुष्टुभ् (श्लोक) — प्रत्येकी 8 अक्षरांचे चार पाद (प्राप्त पाठावरून मोजलेले)</span></p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">यथोदकं दुर्गे वृष्टं पर्वतेषु विधावति । एवं धर्मान् पृथक् पश्यंस्तानेवानुविधावति ॥ १४ ॥</div>
+  <div class="verse-iast">yathodakaṃ durge vṛṣṭaṃ parvateṣu vidhāvati |<br>evaṃ dharmān pṛthak paśyaṃs tān evānuvidhāvati || 14 ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">यथा-उदकम् दुर्गे वृष्टम् पर्वतेषु विधावति । एवम् धर्मान् पृथक् पश्यन्-तान् एव-अनु-विधावति ॥ १४ ॥</div><div class="vig-iast">yathā-udakam durge vṛṣṭam parvateṣu vidhāvati |<br>evam dharmān pṛthak paśyan-tān eva-anu-vidhāvati || 14 ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">यथा दुर्गे वृष्टम् उदकं पर्वतेषु विधावति । एवं धर्मान् पृथक् पश्यन् (सः) तान् एव अनुविधावति ॥</div><div class="vig-iast">yathā durge vṛṣṭam udakaṁ parvateṣu vidhāvati | evaṁ dharmān pṛthak paśyan (saḥ) tān eva anuvidhāvati ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>As water, rained down upon rugged heights, runs off scattered over the mountains — so does one who sees the selves as separate run after those very separate ones.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जसे दुर्गम उंचीवर पडलेले पाणी डोंगरांत विखुरून वाहून जाते, तसा (आत्म्यांना) पृथक् पाहणारा त्याच पृथक् (आत्म्यां)च्या मागे धावतो.</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Bhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>पुनरपि भेददर्शनापवादं ब्रह्मण आह- यथोदकं दुर्गे दुर्गमे देश उच्छ्रिते वृष्टं सिक्तं पर्वतेषु पर्वतवत्सु निम्नप्रदेशेषु विधावति विकीर्णं सद्विनश्यति एवं धर्मान् आत्मनो भिन्नान्पृथक्पश्यन्पृथक् एव प्रतिशरीरं पश्यंस्तानेव शरीरभेदानुवर्तिनोऽनुविधावति। शरीरभेदमेव पृथक्पुनः पुनः प्रतिपद्यत इत्यर्थः ।।14।।</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>Once again it (the Śruti) speaks of the censure of difference-seeing with regard to Brahman — as water, rained and poured down upon a rugged, inaccessible, elevated region, flows away over the mountains toward the low-lying, mountain-flanked regions, and, being scattered, perishes: so one who sees the dharmas — the selves as distinct from the Self — as separate, seeing them separate indeed in every single body, follows after those very (selves) that follow upon the divisions of the body. He attains again and again just the division of bodies, separately — such is the meaning.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पुन्हा एकदा ते (श्रुती) ब्रह्माविषयीच्या भेददर्शनाच्या निषेधाचे प्रतिपादन करते — जसे पाणी दुर्गम, पोहोचण्यास अवघड, उंच देशावर पावसाने पडून ओतले जाऊन डोंगरांवरून डोंगराळ खोल प्रदेशांकडे वाहून जाते आणि विखुरल्यामुळे नाहीसे होते: तसा धर्मांना — आत्म्याहून भिन्न असलेल्या (जीव)आत्म्यांना — पृथक् पाहणारा, प्रत्येक शरीरात त्यांना पृथक्च पाहणारा, शरीरभेदांचे अनुसरण करणाऱ्या त्याच (धर्मां)च्या मागे धावतो. तो पुन्हा पुन्हा फक्त पृथक् शरीरभेदच प्राप्त करतो — असा अर्थ आहे.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">यथा</span>
+    <span class="word-iast">yathā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable, correlative adverb</span><span class="bl-mr lang-mr">अव्यय, संबद्ध क्रियाविशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: यथा</span><span class="bl-mr lang-mr">या श्लोकात: यथा</span></div>
+  <p class="word-meaning lang-en">as; just as</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसे</p>
+  <div class="word-usage">
+    <div class="deva">यथा राजा तथा प्रजाः।</div>
+    <div class="usage-iast">yathā rājā tathā prajāḥ.</div>
+    <div class="usage-meaning lang-en">As the king, so the subjects.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसा राजा तशी प्रजा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उदकम्</span>
+    <span class="word-iast">udakam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, neuter, nominative/accusative singular</span><span class="bl-mr lang-mr">नाम, नपुंसकलिंगी, प्रथमा/द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: उदकम्</span><span class="bl-mr lang-mr">या श्लोकात: उदकम्</span></div>
+  <p class="word-meaning lang-en">water</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाणी</p>
+  <div class="word-usage">
+    <div class="deva">उदकं जीवनस्य मूलम्।</div>
+    <div class="usage-iast">udakaṃ jīvanasya mūlam.</div>
+    <div class="usage-meaning lang-en">Water is the root of life.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाणी हे जीवनाचे मूळ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दुर्गम्</span>
+    <span class="word-iast">durgam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective/noun, neuter (dur-ga, 'hard to traverse')</span><span class="bl-mr lang-mr">विशेषण/नाम, नपुंसकलिंगी (dur-ga, 'पार करण्यास कठीण')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: दुर्गे</span><span class="bl-mr lang-mr">या श्लोकात: दुर्गे</span></div>
+  <p class="word-meaning lang-en">rugged; an inaccessible place</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुर्गम; पोहोचण्यास अवघड ठिकाण</p>
+  <div class="word-usage">
+    <div class="deva">दुर्गे गिरौ मुनयो वसन्ति।</div>
+    <div class="usage-iast">durge girau munayo vasanti.</div>
+    <div class="usage-meaning lang-en">Sages dwell on the inaccessible mountain.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुर्गम डोंगरावर मुनी राहतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">वृष्टम्</span>
+    <span class="word-iast">vṛṣṭam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">past passive participle, neuter, nominative/accusative singular (√vṛṣ, &#x27;to rain&#x27;)</span><span class="bl-mr lang-mr">भूतकालवाचक कर्मणि कृदंत, नपुंसकलिंगी, प्रथमा/द्वितीया एकवचन (√vṛṣ, 'ला पाऊस')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: वृष्टम्</span><span class="bl-mr lang-mr">या श्लोकात: वृष्टम्</span></div>
+  <p class="word-meaning lang-en">rained; poured down</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पडलेले (पावसाचे)</p>
+  <div class="word-usage">
+    <div class="deva">वृष्टं जलं नदीषु वहति।</div>
+    <div class="usage-iast">vṛṣṭaṃ jalaṃ nadīṣu vahati.</div>
+    <div class="usage-meaning lang-en">The rained water flows in rivers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पडलेले पाणी नद्यांतून वाहते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पर्वतः</span>
+    <span class="word-iast">parvataḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, masculine; here locative plural पर्वतेषु</span><span class="bl-mr lang-mr">नाम, पुल्लिंगी; येथे सप्तमी अनेकवचन पर्वतेषु</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पर्वतेषु</span><span class="bl-mr lang-mr">या श्लोकात: पर्वतेषु</span></div>
+  <p class="word-meaning lang-en">on, among the mountains</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>डोंगरांत; पर्वतांवर</p>
+  <div class="word-usage">
+    <div class="deva">पर्वतेषु हिमं पतति।</div>
+    <div class="usage-iast">parvateṣu himaṃ patati.</div>
+    <div class="usage-meaning lang-en">Snow falls on the mountains.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>डोंगरांवर बर्फ पडतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">विधावति</span>
+    <span class="word-iast">vidhāvati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, 3rd person singular, present (vi-√dhāv, &#x27;to run&#x27;)</span><span class="bl-mr lang-mr">क्रियापद, तृतीय पुरुष एकवचन, वर्तमानकाळ (vi-√dhāv, 'धावणे')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: विधावति</span><span class="bl-mr lang-mr">या श्लोकात: विधावति</span></div>
+  <p class="word-meaning lang-en">runs off; flows away scattered</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाहून जाते; विखुरते</p>
+  <div class="word-usage">
+    <div class="deva">मृगो वनं विधावति।</div>
+    <div class="usage-iast">mṛgo vanaṃ vidhāvati.</div>
+    <div class="usage-meaning lang-en">The deer runs off into the forest.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हरीण वनात पळून जाते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एवम्</span>
+    <span class="word-iast">evam</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable</span><span class="bl-mr lang-mr">अव्यय</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: एवम्</span><span class="bl-mr lang-mr">या श्लोकात: एवम्</span></div>
+  <p class="word-meaning lang-en">thus; so; in this way</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे; तसे</p>
+  <div class="word-usage">
+    <div class="deva">एवमुक्त्वा स तूष्णीमभवत्।</div>
+    <div class="usage-iast">evam uktvā sa tūṣṇīm abhavat.</div>
+    <div class="usage-meaning lang-en">Having said thus, he fell silent.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>असे म्हणून तो गप्प झाला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धर्मः</span>
+    <span class="word-iast">dharmaḥ</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, masculine; here accusative plural धर्मान्</span><span class="bl-mr lang-mr">नाम, पुल्लिंगी; येथे द्वितीया अनेकवचन धर्मान्</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: धर्मान्</span><span class="bl-mr lang-mr">या श्लोकात: धर्मान्</span></div>
+  <p class="word-meaning lang-en">here: the individual selves; the distinct souls (jīvas)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>येथे: वैयक्तिक आत्मे; जीव</p>
+  <div class="word-usage">
+    <div class="deva">धर्मान् भिन्नान् पश्यन् मुह्यति।</div>
+    <div class="usage-iast">dharmān bhinnān paśyan muhyati.</div>
+    <div class="usage-meaning lang-en">Seeing the selves as separate, one is deluded.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्यांना भिन्न पाहणारा मोहित होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पृथक्</span>
+    <span class="word-iast">pṛthak</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">indeclinable adverb</span><span class="bl-mr lang-mr">अव्यय क्रियाविशेषण</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पृथक्</span><span class="bl-mr lang-mr">या श्लोकात: पृथक्</span></div>
+  <p class="word-meaning lang-en">separately; apart; distinct</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वेगळे; पृथक्</p>
+  <div class="word-usage">
+    <div class="deva">पृथक् पृथग् जीवा भान्ति।</div>
+    <div class="usage-iast">pṛthak pṛthag jīvā bhānti.</div>
+    <div class="usage-meaning lang-en">The beings appear separately, each apart.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जीव वेगवेगळे भासतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पश्यन्</span>
+    <span class="word-iast">paśyan</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">present participle, masculine, nominative singular (√dṛś, &#x27;to see&#x27;)</span><span class="bl-mr lang-mr">वर्तमानकालवाचक कृदंत, पुल्लिंगी, प्रथमा एकवचन (√dṛś, 'पाहणे')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पश्यन्</span><span class="bl-mr lang-mr">या श्लोकात: पश्यन्</span></div>
+  <p class="word-meaning lang-en">seeing; perceiving</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाहणारा</p>
+  <div class="word-usage">
+    <div class="deva">आत्मानं पश्यन् शान्तो भवति।</div>
+    <div class="usage-iast">ātmānaṃ paśyan śānto bhavati.</div>
+    <div class="usage-meaning lang-en">Seeing the Self, one becomes peaceful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्म्याला पाहणारा शांत होतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तान्</span>
+    <span class="word-iast">tān</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">pronoun, masculine, accusative plural</span><span class="bl-mr lang-mr">सर्वनाम, पुल्लिंगी, द्वितीया अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तान्</span><span class="bl-mr lang-mr">या श्लोकात: तान्</span></div>
+  <p class="word-meaning lang-en">them</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्यांना</p>
+  <div class="word-usage">
+    <div class="deva">तान् सर्वान् गुरुर्बोधयति।</div>
+    <div class="usage-iast">tān sarvān gurur bodhayati.</div>
+    <div class="usage-meaning lang-en">The teacher instructs them all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरू त्या सर्वांना उपदेश करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुविधावति</span>
+    <span class="word-iast">anuvidhāvati</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, 3rd person singular, present (anu-vi-√dhāv, &#x27;to run after&#x27;)</span><span class="bl-mr lang-mr">क्रियापद, तृतीय पुरुष एकवचन, वर्तमानकाळ (anu-vi-√dhāv, 'धावणे नंतर')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अनुविधावति</span><span class="bl-mr lang-mr">या श्लोकात: अनुविधावति</span></div>
+  <p class="word-meaning lang-en">follows after; runs along behind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मागे धावतो; अनुसरण करतो</p>
+  <div class="word-usage">
+    <div class="deva">छाया देहमनुविधावति।</div>
+    <div class="usage-iast">chāyā deham anuvidhāvati.</div>
+    <div class="usage-meaning lang-en">The shadow follows the body.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सावली शरीराच्या मागे जाते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Every time I define myself by a separate identity — this body, this role, this story — I scatter like that rainwater, and I must chase each scattered drop through another birth. Difference-seeing is not a philosophical error only; it is the very mechanism of rebirth. The mantra&#x27;s warning is also its mercy: stop dividing, and the running stops with it.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रत्येक वेळी जेव्हा मी स्वतःला वेगळ्या ओळखीने — हे शरीर, ही भूमिका, ही कथा — परिभाषित करतो, तेव्हा मी त्या पावसाच्या पाण्यासारखा विखुरतो, आणि प्रत्येक विखुरलेल्या थेंबाच्या मागे आणखी एका जन्मातून धावावे लागते. भेददर्शन हे केवळ तात्त्विक चूक नाही; तोच पुनर्जन्माचा तंत्र आहे. मंत्राची चेतावणी हीच त्याची कृपाही आहे: विभागणे थांबवा, आणि धावणेसुद्धा थांबते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Ānandagiri&#x27;s Ṭīkā</span><span class="bl-mr lang-mr">आनंदगिरींची टीका</span></div><div class="lang-en"><div class="trans-label">English</div><p>The Ṭīkā lingers on the precision of the simile, for every word earns its place. &quot;Durge&quot; — the inaccessible height — is the realm of embodied life, hard to climb out of; &quot;parvateṣu&quot; are the countless bodies; &quot;vikīrṇaṃ sad vinaśyati&quot; shows that the scattered one does not merely wander but perishes as a knower — his wisdom is lost among the fragments. &quot;Dharmān&quot; is glossed as the jīvas, the selves taken as distinct from the one Self; note the double emphasis — &quot;pṛthak paśyan, pṛthak eva pratisharīraṃ paśyan&quot; — seeing them separate, and seeing them separate in every body indeed: the error is not occasional but systematic, renewed with each embodiment. And &quot;anuvidhāvati&quot; mirrors &quot;vidhāvati&quot;: as the water runs, so he runs — the punishment fits the perception with perfect symmetry, for one becomes what one beholds.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टीका उपमेच्या नेमकेपणावर थांबते, कारण प्रत्येक शब्द आपले स्थान सिद्ध करतो. &quot;दुर्गे&quot; — पोहोचण्यास अवघड उंची — म्हणजे देहधारी जीवनाचे क्षेत्र, ज्यातून बाहेर पडणे कठीण; &quot;पर्वतेषु&quot; म्हणजे असंख्य शरीरे; &quot;विकीर्णं सद् विनश्यति&quot; हे दाखवते की विखुरलेला केवळ भटकत नाही तर ज्ञाता म्हणून नष्ट होतो — त्याचे ज्ञान तुकड्यांत हरवते. &quot;धर्मान्&quot; चा अर्थ जीव — एका आत्म्याहून भिन्न मानलेले आत्मे — असा केला आहे; दुहेरी भर लक्षात घ्या — &quot;पृथक् पश्यन्, पृथक् एव प्रतिशरीरं पश्यन्&quot; — त्यांना पृथक् पाहणारा, आणि प्रत्येक शरीरात खरोखरच पृथक् पाहणारा: चूक ही कधीकधीची नाही तर पद्धतशीर आहे, प्रत्येक देहधारणेबरोबर नव्याने होते. आणि &quot;अनुविधावति&quot; हे &quot;विधावति&quot; चे प्रतिबिंब आहे: जसे पाणी धावते तसा तो धावतो — दंड हा धारणेप्रमाणेच परिपूर्ण सममितीने जुळतो, कारण माणूस जे पाहतो तेच होतो.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Advaita-vedānta reading</span><span class="bl-mr lang-mr">अद्वैत-वेदान्त वाचन</span></div><div class="lang-en"><div class="trans-label">English</div><p>This is the negative counterpart of the previous mantra&#x27;s promise: where the knower of oneness becomes one like water poured into water, the seer of difference is scattered like water on rocks. The logic is rigorously non-dual: multiplicity is never denied as appearance — bodies, persons, histories all appear — but the division is located entirely in the seeing, not in the seen. &quot;Śarīrabhedam eva pṛthak punaḥ punaḥ pratipadyate&quot; — he obtains again and again only bodily division: saṃsāra is not a place one goes but a perception one repeats. The mantra thus answers the secret hope that one might keep one&#x27;s cherished separateness and still be free; Śaṅkara&#x27;s gloss closes that door gently but firmly — the separate self one clings to is precisely the vehicle of the next birth.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मागच्या मंत्राच्या आश्वासनाचा हा नकारात्मक प्रतिरूप आहे: जिथे एकत्व जाणणारा पाण्यात पाणी ओतल्याप्रमाणे एक होतो, तिथे भेद पाहणारा खडकांवरील पाण्यासारखा विखुरतो. तर्क हा काटेकोरपणे अद्वैती आहे: देखावा म्हणून अनेकत्वाचा कधीही निषेध नाही — शरीरे, व्यक्ती, इतिहास सर्व दिसतात — पण विभाग हा पूर्णपणे पाहण्यात आहे, पाहिलेल्यात नाही. &quot;शरीरभेदमेव पृथक् पुनः पुनः प्रतिपद्यते&quot; — तो पुन्हा पुन्हा फक्त शारीरिक विभागच प्राप्त करतो: संसार हे जाण्याचे ठिकाण नसून पुनरावृत्त होणारी धारणा आहे. अशा रीतीने मंत्र त्या गुप्त आशेला उत्तर देतो की आपले लाडके वेगळेपण जपूनही मुक्त होता येईल; शंकराचार्यांची टीका ते दार हळुवारपणे पण ठामपणे बंद करते — ज्या वेगळ्या स्वतःला माणूस चिकटून राहतो तेच पुढच्या जन्माचे वाहन आहे.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sādhana perspective</span><span class="bl-mr lang-mr">साधनेचा दृष्टिकोन</span></div><div class="lang-en"><div class="trans-label">English</div><p>Watch the scattering happen in a single day: I am one person with my colleague, another with my child, a third alone with my ambitions — each fragment demanding its own defense, its own future. The sādhanā here is gathering rather than adding: before sleep, review the day&#x27;s many selves and ask, &quot;who watched all of these?&quot; That watcher never scattered, though the watched did. A practical vow follows from the mantra — whenever you catch yourself saying &quot;I am this body, this success, this wound,&quot; pause and complete the sentence differently: &quot;this appears in me.&quot; Repeated daily, the water stops running downhill and begins to pool into stillness.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>एका दिवसात विखुरणे घडताना पहा: सहकाऱ्यासमोर मी एक व्यक्ती, मुलासमोर दुसरी, महत्त्वाकांक्षांबरोबर एकटा तिसरीच — प्रत्येक तुकडा स्वतःचे रक्षण, स्वतःचे भविष्य मागत असतो. येथील साधना ही मिळवण्याची नसून गोळा करण्याची आहे: झोपण्यापूर्वी दिवसातील अनेक स्वतःचा आढावा घ्या आणि विचारा, &quot;या सर्वांना कोणी पाहिले?&quot; पाहणारा कधी विखुरला नाही, पाहिलेले विखुरले तरी. मंत्रातून एक व्यावहारिक व्रत निघते — जेव्हा जेव्हा तुम्ही स्वतःला &quot;मी हे शरीर आहे, हे यश आहे, ही जखम आहे&quot; म्हणताना पकडता, तेव्हा थांबा आणि वाक्य वेगळ्या रीतीने पूर्ण करा: &quot;हे माझ्यात दिसते.&quot; रोज पुनरावृत्ती केली तर पाणी उतारावर वाहणे थांबवते आणि स्थिरतेत साठू लागते.</p></div></div>
+
+
+<div class="pagenav"><a href="verse-84.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Mantra 2.1.13</span><span class="bl-mr lang-mr">मंत्र 2.1.13</span></div></a><a class="next" href="verse-86.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Mantra 2.1.15</span><span class="bl-mr lang-mr">मंत्र 2.1.15</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ सह नाववतु सह नौ भुनक्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kaṭha Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कठ उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'katha-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

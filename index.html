@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaṭha Upaniṣad — Mantra by Mantra</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/.glance{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.9rem 1.1rem;margin:1rem 0}
+.glance h3{margin:.1rem 0 .4rem;font-size:1.05rem;color:var(--accent)}.glance ul{margin:.2rem 0 0;padding-left:1.2rem}.glance li{margin:.25rem 0}.glance a{color:var(--accent)}
+body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr,body[data-lang="both"] th .bl-mr,body[data-lang="both"] h2 .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before,body[data-lang="both"] th .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] h2 .bl-mr::before{content:" / ";opacity:.6}/*IDX-CSS*/
+body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+.ovibar{height:6px;border-radius:3px;background:var(--accent-soft);margin:.5rem 0 .2rem;overflow:hidden}.ovibar i{display:block;height:100%;background:var(--accent);opacity:.75}/*BAR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kaṭha Upaniṣad Study</span><span class="bl-mr lang-mr">कठ उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ सह नाववतु सह नौ भुनक्तु ॥</div>
+
+<h1>कठोपनिषत्</h1>
+<h2 class="catch" style="margin-top:0;border:0;padding:0"><span class="bl-en lang-en">Kaṭha Upaniṣad — Mantra by Mantra</span><span class="bl-mr lang-mr">कठ उपनिषद — मंत्रानुसार</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The Upaniṣad of the boy who questioned Death — 120 mantras of the Kaṭha branch of the Kṛṣṇa Yajurveda, in two adhyāyas of three vallīs each: the story of Naciketas, who would not sell his third boon — the question of what survives death — for all the pleasures of heaven, and Yama&#x27;s answer: śreyas against preyas, the chariot of the body, the ladder from senses to Puruṣa, and the Self whom the sun does not outshine. A slow, mantra-by-mantra deep dive: Devanagari and IAST, sandhi-vigraha, anvaya (prose order), Śaṅkara&#x27;s bhāṣya in full, word-by-word grammar with usage examples, English and Marathi translations, spiritual meaning, and the commentaries verified for each mantra. The six vallīs are the text&#x27;s own divisions; mantras are cited by adhyāya, vallī and number (e.g. 1.3.3) throughout, in files numbered 1–120 in sequence.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>मृत्यूला प्रश्न विचारणाऱ्या मुलाचे हे उपनिषद — कृष्ण यजुर्वेदाच्या कठ शाखेचे 120 मंत्र, प्रत्येकी तीन वल्ल्यांच्या दोन अध्यायांत: नचिकेतसाची कथा, ज्याने आपला तिसरा वर — मृत्यूनंतर काय उरते हा प्रश्न — स्वर्गातील सर्व सुखांच्या बदल्यात विकण्यास नकार दिला, आणि यमाचे उत्तर: श्रेयस विरुद्ध प्रेयस, शरीराचा रथ, इंद्रियापासून पुरुषापर्यंतची शिडी, आणि ज्याला सूर्यही मागे टाकू शकत नाही तो आत्मा. मंत्रामंत्राचा संथ अभ्यास: देवनागरी आणि IAST, संधि-विग्रह, अन्वय (सरळ क्रम), शंकराचार्यांचे भाष्य संपूर्ण, शब्दशः व्याकरण आणि वापराच्या उदाहरणांसह शब्द-विश्लेषण, इंग्रजी आणि मराठी भाषांतरे, आध्यात्मिक अर्थ, आणि प्रत्येक मंत्रासाठी पडताळलेली भाष्ये. सहा वल्ल्या म्हणजे या ग्रंथाचे स्वतःचे विभाग; मंत्रांचा उल्लेख अध्याय, वल्ली आणि क्रमांकाने (उदा. 1.3.3) केला जातो, आणि फायली 1–120 अशा क्रमाने आहेत.</p></div>
+<div class="verse-block">
+  <div class="trans-label">Śānti-mantra · शान्तिमन्त्रः</div>
+  <div class="deva verse-deva" style="font-size:1.25rem;line-height:2">ॐ सह नाववतु । सह नौ भुनक्तु । सह वीर्यं करवावहै ।<br>तेजस्वि नावधीतमस्तु मा विद्विषावहै ॥ ॐ शान्तिः शान्तिः शान्तिः ॥</div>
+  <div class="verse-iast">oṃ saha nāvavatu | saha nau bhunaktu | saha vīryaṃ karavāvahai |<br>tejasvi nāvadhītam astu mā vidviṣāvahai ॥ oṃ śāntiḥ śāntiḥ śāntiḥ ॥</div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Oṃ. May He protect us both (teacher and pupil). May He nourish us both. May we work together with energy and vigour. May our study be luminous; may we never dislike one another. Oṃ. Peace, peace, peace.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ॐ. त्याने आम्हा दोघांचेही (गुरू आणि शिष्य) रक्षण करावे. त्याने आम्हा दोघांचेही पोषण करावे. आम्ही दोघेही सामर्थ्याने आणि उत्साहाने एकत्र कार्य करू या. आमचा अभ्यास तेजस्वी होवो; आम्ही कधीही एकमेकांचा द्वेष करू नये. ॐ. शांती, शांती, शांती.</p></div></div>
+</div>
+<a class="about-card" href="overview.html">
+  <h3><span class="bl-en lang-en">About this Upaniṣad →</span><span class="bl-mr lang-mr">या उपनिषदाविषयी →</span></h3>
+  <p style="margin:0"><span class="lang-en">Where it sits in the Veda (Kṛṣṇa Yajurveda, Kaṭha śākhā), the story of Naciketas and his three boons, why it is a core (mukhya) Upaniṣad — third in the Muktikā canon — its mixed prose-and-verse language, its philosophy of śreyas and preyas and the chariot, and its commentaries, headed by Śaṅkara&#x27;s bhāṣya.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>हे उपनिषद वेदामध्ये कोठे आहे (कृष्ण यजुर्वेद, कठ शाखा), नचिकेतसाची आणि त्याच्या तीन वरांची कथा, हे मुख्य उपनिषद का आहे — मुक्तिका यादीत तिसरे — त्याची गद्य-पद्य मिश्र भाषा, श्रेयस-प्रेयस आणि रथाचे त्याचे तत्त्वज्ञान, आणि शंकराचार्यांच्या भाष्यापासून सुरू होणारी त्याची भाष्यपरंपरा.</span></p>
+</a>
+<div class="glance"><h3><span class="bl-en lang-en">At a glance</span><span class="bl-mr lang-mr">एका दृष्टिक्षेपात</span></h3><ul><li><span class="bl-en lang-en">6 sections and 120 pages, one for each mantra. The longest section is Adhyāya 1, Vallī 1 (29 pages).</span><span class="bl-mr lang-mr">6 विभाग आणि 120 पाने. सर्वांत मोठा विभाग: अध्याय 1, वल्ली 1 (29 पाने).</span></li></ul></div>
+<div class="glance"><h3><span class="bl-en lang-en">Where to start</span><span class="bl-mr lang-mr">कुठून सुरुवात करावी</span></h3><ul><li><a href="overview.html"><span class="bl-en lang-en">Overview</span><span class="bl-mr lang-mr">विहंगावलोकन</span></a>: <span class="bl-en lang-en">the text, its place in the Veda, its commentaries and how to read this library.</span><span class="bl-mr lang-mr">ग्रंथ, वेदातील त्याचे स्थान, भाष्ये आणि हे ग्रंथालय कसे वाचावे.</span></li><li><a href="valli-01/index.html"><span class="bl-en lang-en">First section</span><span class="bl-mr lang-mr">पहिला विभाग</span></a>: <span class="bl-en lang-en">Adhyāya 1, Vallī 1 — Naciketas and the Three Boons</span><span class="bl-mr lang-mr">अध्याय 1, वल्ली 1 — नचिकेता आणि तीन वर</span></li></ul></div>
+<h2 class="catch"><span class="bl-en lang-en">Vallīs</span><span class="bl-mr lang-mr">वल्ली</span></h2>
+
+<a class="ch-card" href="valli-01/index.html">
+  <h3><span class="bl-en lang-en">Adhyāya 1, Vallī 1 — Naciketas and the Three Boons</span><span class="bl-mr lang-mr">अध्याय 1, वल्ली 1 — नचिकेता आणि तीन वर</span></h3>
+  <div class="deva">प्रथमा वल्ली</div>
+  <p class="meta"><span class="bl-en lang-en">Adhyāya 1 · Vallī 1 · 29 mantras · refs 1.1.1–1.1.29 · Mantras 1.1.1–1.1.29 mantras</span><span class="bl-mr lang-mr">अध्याय 1 · वल्ली 1 · 29 मंत्र · संदर्भ 1.1.1–1.1.29 · मंत्र 1.1.1–1.1.29</span></p>
+  <div class="ovibar" title="29 pages"><i style="width:100%"></i></div>
+  <p><span class="lang-en">The story opens: a flawed sacrifice, a son given to Death, three nights of waiting, and the third boon — the question of what survives death.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>कथा सुरू होते: एक सदोष यज्ञ, मृत्यूला दिलेला पुत्र, प्रतीक्षेच्या तीन रात्री, आणि तिसरा वर — मृत्यूनंतर काय टिकून राहते हा प्रश्न.</span></p>
+</a>
+<a class="ch-card" href="valli-02/index.html">
+  <h3><span class="bl-en lang-en">Adhyāya 1, Vallī 2 — Śreyas and Preyas: the Good and the Pleasant</span><span class="bl-mr lang-mr">अध्याय 1, वल्ली 2 — श्रेयस आणि प्रेयस: कल्याणकारक आणि सुखकारक</span></h3>
+  <div class="deva">द्वितीया वल्ली</div>
+  <p class="meta"><span class="bl-en lang-en">Adhyāya 1 · Vallī 2 · 25 mantras · refs 1.2.1–1.2.25 · Mantras 1.2.1–1.2.25 mantras</span><span class="bl-mr lang-mr">अध्याय 1 · वल्ली 2 · 25 मंत्र · संदर्भ 1.2.1–1.2.25 · मंत्र 1.2.1–1.2.25</span></p>
+  <div class="ovibar" title="25 pages"><i style="width:86%"></i></div>
+  <p><span class="lang-en">Yama tests Naciketas with every pleasure of heaven; the boy refuses them all, and the teaching on the Self begins — the good (śreyas) against the pleasant (preyas).</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>यम स्वर्गातील सर्व सुखांनी नचिकेताची परीक्षा घेतो; तो मुलगा ती सर्व नाकारतो, आणि आत्म्याविषयीचा उपदेश सुरू होतो — श्रेयस् (श्रेय) विरुद्ध प्रेयस् (प्रिय).</span></p>
+</a>
+<a class="ch-card" href="valli-03/index.html">
+  <h3><span class="bl-en lang-en">Adhyāya 1, Vallī 3 — The Chariot and the Goal</span><span class="bl-mr lang-mr">अध्याय 1, वल्ली 3 — रथ आणि ध्येय</span></h3>
+  <div class="deva">तृतीया वल्ली</div>
+  <p class="meta"><span class="bl-en lang-en">Adhyāya 1 · Vallī 3 · 17 mantras · refs 1.3.1–1.3.17 · Mantras 1.3.1–1.3.17 mantras</span><span class="bl-mr lang-mr">अध्याय 1 · वल्ली 3 · 17 मंत्र · संदर्भ 1.3.1–1.3.17 · मंत्र 1.3.1–1.3.17</span></p>
+  <div class="ovibar" title="17 pages"><i style="width:59%"></i></div>
+  <p><span class="lang-en">The famous chariot allegory, the ladder of beings from senses to the Puruṣa, Om as the bow&#x27;s target — and the call to arise and awake.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>प्रसिद्ध रथरूपक, इंद्रियापासून पुरुषापर्यंतची सत्त्वांची शिडी, धनुष्याचे लक्ष्य म्हणून ॐ — आणि उठा, जागे व्हा हा आवाज.</span></p>
+</a>
+<a class="ch-card" href="valli-04/index.html">
+  <h3><span class="bl-en lang-en">Adhyāya 2, Vallī 1 — The Inward Turn</span><span class="bl-mr lang-mr">अध्याय 2, वल्ली 1 — अंतर्मुखता</span></h3>
+  <div class="deva">चतुर्थी वल्ली</div>
+  <p class="meta"><span class="bl-en lang-en">Adhyāya 2 · Vallī 1 · 15 mantras · refs 2.1.1–2.1.15 · Mantras 2.1.1–2.1.15 mantras</span><span class="bl-mr lang-mr">अध्याय 2 · वल्ली 1 · 15 मंत्र · संदर्भ 2.1.1–2.1.15 · मंत्र 2.1.1–2.1.15</span></p>
+  <div class="ovibar" title="15 pages"><i style="width:52%"></i></div>
+  <p><span class="lang-en">The senses stream outward by design; the wise turn the eye inward. The city of eleven gates, and the Self who is not slain when the body is slain.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>इंद्रिये स्वभावतःच बाहेरच्या दिशेने वाहतात; शहाणे डोळा आत वळवतात. अकरा द्वारांचे नगर, आणि शरीर मारले गेले तरी न मारला जाणारा आत्मा.</span></p>
+</a>
+<a class="ch-card" href="valli-05/index.html">
+  <h3><span class="bl-en lang-en">Adhyāya 2, Vallī 2 — The One in All Beings</span><span class="bl-mr lang-mr">अध्याय 2, वल्ली 2 — सर्व भूतांतील एकच तत्त्व</span></h3>
+  <div class="deva">पञ्चमी वल्ली</div>
+  <p class="meta"><span class="bl-en lang-en">Adhyāya 2 · Vallī 2 · 15 mantras · refs 2.2.1–2.2.15 · Mantras 2.2.1–2.2.15 mantras</span><span class="bl-mr lang-mr">अध्याय 2 · वल्ली 2 · 15 मंत्र · संदर्भ 2.2.1–2.2.15 · मंत्र 2.2.1–2.2.15</span></p>
+  <div class="ovibar" title="15 pages"><i style="width:52%"></i></div>
+  <p><span class="lang-en">Fire entering all forms, the sun unstained by the eye&#x27;s faults, the one inner Self of all beings — and the great &#x27;there the sun does not shine&#x27;.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>सर्व रूपांत प्रवेश करणारा अग्नी, डोळ्यांच्या दोषांनी कलंकित न होणारा सूर्य, सर्व प्राण्यांचा एकच अंतरात्मा — आणि ते महान &#x27;तेथे सूर्य प्रकाशत नाही&#x27;.</span></p>
+</a>
+<a class="ch-card" href="valli-06/index.html">
+  <h3><span class="bl-en lang-en">Adhyāya 2, Vallī 3 — The Aśvattha Tree and the End of the Teaching</span><span class="bl-mr lang-mr">अध्याय 2, वल्ली 3 — अश्वत्थ वृक्ष आणि उपदेशाची सांगता</span></h3>
+  <div class="deva">षष्ठी वल्ली</div>
+  <p class="meta"><span class="bl-en lang-en">Adhyāya 2 · Vallī 3 · 19 mantras · refs 2.3.1–2.3.19 · Mantras 2.3.1–2.3.19 mantras</span><span class="bl-mr lang-mr">अध्याय 2 · वल्ली 3 · 19 मंत्र · संदर्भ 2.3.1–2.3.19 · मंत्र 2.3.1–2.3.19</span></p>
+  <div class="ovibar" title="19 pages"><i style="width:66%"></i></div>
+  <p><span class="lang-en">The eternal aśvattha rooted above, yoga as the steady holding of the senses, and Naciketas — freed from virtue and vice — attains immortality.</span><span class="lang-mr pair-mr"><span class="trans-label">मराठी &middot; </span>वर मुळे असलेला शाश्वत अश्वत्थ, इंद्रियांचे स्थिर धारण म्हणजे योग, आणि नचिकेता — पुण्य व पाप यांपासून मुक्त होऊन — अमरत्व प्राप्त करतो.</span></p>
+</a>
+
+<div class="jayjay end deva">॥ ॐ सह नाववतु सह नौ भुनक्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kaṭha Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कठ उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'katha-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

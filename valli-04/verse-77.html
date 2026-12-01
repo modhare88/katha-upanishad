@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kaṭha 2.1.6 — Adhyāya 2, Vallī 1 — The Inward Turn: “यः पूर्वं तपसो जातमद्भ्यः पूर्वमजायत ।” — English and Marathi translation, word-by-word analysis and commentary. Kaṭha Upaniṣad Study.">
+<title>Kaṭha 2.1.6 — Adhyāya 2, Vallī 1 — The Inward Turn</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+.pair-mr{display:block;margin-top:.45rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:4.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+.bhashya{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 1rem}
+.bhashya .bhashya-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;
+  color:var(--muted);margin-bottom:.5rem}
+.bhashya .deva{font-size:1.08rem;line-height:2}
+.chandas{font-size:.9rem;color:var(--muted)}
+table.facts,table.tbl{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.98rem}
+table.facts th,table.facts td,table.tbl th,table.tbl td{border:1px solid var(--border);
+  padding:.55rem .8rem;text-align:left;vertical-align:top;background:var(--card)}
+table.facts th{width:11rem;color:var(--accent);background:var(--accent-soft);font-weight:bold}
+table.tbl th{color:var(--accent);background:var(--accent-soft)}
+.about-card{display:block;background:#f7f1e3;border:1px solid var(--gold);border-radius:12px;
+  padding:1.2rem 1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink)}
+.about-card:hover{border-color:var(--accent)}
+.about-card h3{margin:0 0 .3rem;color:var(--accent);font-size:1.25rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="bl-en lang-en">Kaṭha Upaniṣad Study</span><span class="bl-mr lang-mr">कठ उपनिषद अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ ॐ सह नाववतु सह नौ भुनक्तु ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="bl-en lang-en">Kaṭha</span><span class="bl-mr lang-mr">कठ</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html"><span class="bl-en lang-en">Adhyāya 2, Vallī 1 — The Inward Turn</span><span class="bl-mr lang-mr">अध्याय 2, वल्ली 1 — अंतर्मुखता</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="bl-en lang-en">Mantra 2.1.6</span><span class="bl-mr lang-mr">मंत्र 2.1.6</span></span>
+</div>
+<h1><span class="bl-en lang-en">Mantra 2.1.6</span><span class="bl-mr lang-mr">मंत्र 2.1.6</span></h1>
+<p class="meta"><span class="bl-en lang-en">Adhyāya 2, Vallī 1 — The Inward Turn · चतुर्थी वल्ली · Mantra 77 of 120</span><span class="bl-mr lang-mr">अध्याय 2, वल्ली 1 — अंतर्मुखता · चतुर्थी वल्ली · मंत्र 77 / 120</span></p>
+<p class="chandas"><span class="bl-en lang-en">Form · gadya-padya (mixed prose and verse) · Mixed prose and verse (gadya-padya) — segments of 16, 16, 4 syllables (counted from the received text)</span><span class="bl-mr lang-mr">रूप · गद्य-पद्य (मिश्र) — खंड: 16, 16, 4 अक्षरे (प्राप्त पाठावरून मोजलेले)</span></p>
+
+<div class="verse-block">
+  <div class="deva verse-deva">यः पूर्वं तपसो जातमद्भ्यः पूर्वमजायत ।<br>गुहां प्रविश्य तिष्ठन्तं यो भूतेभिर्व्यपश्यत । एतद्वै तत् ॥ ६ ॥</div>
+  <div class="verse-iast">yaḥ pūrvaṃ tapaso jātam adbhyaḥ pūrvam ajāyata |<br>guhāṃ praviśya tiṣṭhantaṃ yo bhūtebhir vyapaśyata | etad vai tat || 6 ||</div>
+  <div class="verse-vigraha"><div class="lbl">&#x0938;&#x0928;&#x094d;&#x0927;&#x093f;&#x0935;&#x093f;&#x0917;&#x094d;&#x0930;&#x0939; &middot; sandhi-vigraha (word by word)</div><div class="deva">यः पूर्वम् तपसः जातम् अद्भ्यः पूर्वम् अजायत ।<br>गुहाम् प्र-विश्य तिष्ठन्तम् यः भूतेभिः वि-अपश्यत । एतत् वै तत् ॥ ६ ॥</div><div class="vig-iast">yaḥ pūrvam tapasaḥ jātam adbhyaḥ pūrvam ajāyata |<br>guhām pra-viśya tiṣṭhantam yaḥ bhūtebhiḥ vi-apaśyata | etat vai tat || 6 ||</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">यः तपसः पूर्वं जातम् अद्भ्यः पूर्वम् अजायत । यः गुहां प्रविश्य तिष्ठन्तं भूतेभिः व्यपश्यत । एतद् वै तत् ॥</div><div class="vig-iast">yaḥ tapasaḥ pūrvaṁ jātam adbhyaḥ pūrvam ajāyata | yaḥ guhāṁ praviśya tiṣṭhantaṁ bhūtebhiḥ vyapaśyata | etad vai tat ||</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>He who was born first from tapas, born before the waters — who, having entered the cave (of the heart), abides there, and who is seen together with the elements — this indeed is That.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जो तपापासून प्रथम उत्पन्न झाला, जो पाण्याआधी उत्पन्न झाला — जो गुहा (हृदयाकाश) प्रवेश करून तेथे राहतो, जो भूतांसह (कार्यकारणरूप भूतांसह) दिसतो — हेच ते (ब्रह्म) होय.</p></div></div>
+</div>
+
+<h2>&#x0936;&#x093e;&#x0919;&#x094d;&#x0915;&#x0930;&#x092d;&#x093e;&#x0937;&#x094d;&#x092f;&#x092e;&#x094d; &middot; &#x0100;di &#x015a;a&#x1e45;kara's Bh&#x0101;&#x1e63;ya &mdash; Bhāṣya</h2>
+<div class="bhashya">
+  <div class="bhashya-label">&#x092e;&#x0942;&#x0932;&#x092e;&#x094d; &middot; the commentary in Sanskrit</div>
+  <div class="deva"><p>यः कश्चिन्मुमुक्षुः पूर्वं प्रथमं तपसो ज्ञानादिलक्षणाद् ब्रह्मण इत्येतज्जातमुत्पन्नं हिरण्यगर्भम्;किमपेक्ष्य पूर्वमित्याह - अद्भ्यः पूर्वमप्सहितेभ्यः पञ्चभूतेभ्यो न केवलाभ्योऽद्भ्य इत्यभिप्रायः; अजायत उत्पन्नो यस्तं प्रथमजं देवादिशरीराण्युत्पाद्य सर्वप्राणिगुहां हृदयाकाशं प्रविश्य तिष्ठन्तं शब्दादीनुपलाभमानं भूतेभिर्भूतैः कार्यकरणलक्षणैः सह तिष्ठन्तं यो व्यपश्यत यः पश्यतीत्येतत्। य एवं पश्यति स एतदेव पश्यति यत्तत्प्रकृतं ब्रह्म ।।6।।</p></div>
+  <div style="margin-top:1rem"><div class="lang-en"><div class="trans-label">English</div><p>Whoever — any seeker of liberation (mumukṣu) — sees the one born first (pūrvam), the primary one (prathamam): born, produced (jātam, utpannam) from tapas — from Brahman characterized by knowledge and the like (jñānādi-lakṣaṇa): this is Hiraṇyagarbha.</p><p>&#x27;With reference to what is he first (pūrvam)?&#x27; — this is answered: &#x27;अद्भ्यः पूर्वम्&#x27; — before the waters — that is, before the five elements accompanied by water (apsahitāni pañcabhūtāni), not before water alone (na kevalābhyaḥ adbhyaḥ); such is the intended sense.</p><p>&#x27;अजायत&#x27; — who was born, who came into being: that first-born one, having produced the bodies of gods and the rest (devādi-śarīrāṇi utpādya), having entered the cave of all beings — the space of the heart (hṛdayākāśa) — and abiding there, perceiving sounds and the rest (śabdādi upalabhamāna), and abiding together with the elements, the beings characterized as effects and instruments (kāryakaraṇa-lakṣaṇa) — whoever sees (vyapaśyata) him thus, that is, whoever sees (yaḥ paśyati) him —</p><p>whoever sees in this way sees this very thing — that Brahman which is the subject under discussion (prakṛta). This indeed is That.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जो कोणी मुमुक्षु (मोक्षेच्छु) पूर्वम् (प्रथम) — प्रथमम् — तपसः (तपापासून), ज्ञानादी लक्षणांनी युक्त ब्रह्मापासून जातम् (उत्पन्न) झालेल्याला — हिरण्यगर्भाला — पाहतो.</p><p>&#x27;कोणाच्या अपेक्षेने पूर्वम् (प्रथम)?&#x27; याचे उत्तर दिले आहे — &#x27;अद्भ्यः पूर्वम्&#x27; — पाण्याआधी — म्हणजे पाण्यासहित पंचमहाभूतांआधी, केवळ पाण्याआधी नव्हे; असा अभिप्राय आहे.</p><p>&#x27;अजायत&#x27; — जो उत्पन्न झाला : त्या प्रथमजाला — देवादी शरीरांना उत्पन्न करून, सर्व प्राण्यांच्या गुहेत — हृदयाकाशात — प्रवेश करून राहणाऱ्याला, शब्दादींचे ज्ञान घेणाऱ्याला, आणि भूतांसह — कार्यकारणलक्षण भूतांसह — राहणाऱ्याला जो व्यपश्यत (पाहतो), म्हणजे जो पाहतो —</p><p>जो अशा प्रकारे पाहतो तो हेच पाहतो — जे ते प्रकृत (विचाराधीन) ब्रह्म आहे. हेच ते होय.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पूर्व</span>
+    <span class="word-iast">pūrva</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">adjective, neuter, accusative singular (also used adverbially)</span><span class="bl-mr lang-mr">विशेषण, नपुंसकलिंगी, द्वितीया एकवचन (सुद्धा वापरलेले क्रियाविशेषण म्हणून)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: पूर्वं</span><span class="bl-mr lang-mr">या श्लोकात: पूर्वं</span></div>
+  <p class="word-meaning lang-en">first, prior, former</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रथम, पूर्वीचा</p>
+  <div class="word-usage">
+    <div class="deva">पूर्वं तपसः हिरण्यगर्भो जातः।</div>
+    <div class="usage-iast">pūrvaṃ tapasaḥ hiraṇyagarbho jātaḥ.</div>
+    <div class="usage-meaning lang-en">First, Hiraṇyagarbha was born from tapas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रथम तपापासून हिरण्यगर्भ उत्पन्न झाला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तपस्</span>
+    <span class="word-iast">tapas</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, neuter, ablative singular</span><span class="bl-mr lang-mr">नाम, नपुंसकलिंगी, पंचमी एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तपसः</span><span class="bl-mr lang-mr">या श्लोकात: तपसः</span></div>
+  <p class="word-meaning lang-en">from tapas — austerity; here, Brahman characterized by knowledge (jñānādi-lakṣaṇa)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तपापासून — तप; येथे ज्ञानादी लक्षणांनी युक्त ब्रह्म</p>
+  <div class="word-usage">
+    <div class="deva">तपसा ब्रह्म विजिज्ञासस्व।</div>
+    <div class="usage-iast">tapasā brahma vijijñāsasva.</div>
+    <div class="usage-meaning lang-en">Seek to know Brahman through tapas.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तपाने ब्रह्म जाणण्याची इच्छा कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जात</span>
+    <span class="word-iast">jāta</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">past passive participle of √जन्, neuter, accusative singular</span><span class="bl-mr lang-mr">भूतकालवाचक कर्मणि कृदंत √जन् चे, नपुंसकलिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: जातम्</span><span class="bl-mr lang-mr">या श्लोकात: जातम्</span></div>
+  <p class="word-meaning lang-en">born, produced</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उत्पन्न, जन्मलेला</p>
+  <div class="word-usage">
+    <div class="deva">जातं जगत् ब्रह्मण एव।</div>
+    <div class="usage-iast">jātaṃ jagad brahmaṇa eva.</div>
+    <div class="usage-meaning lang-en">The born world is from Brahman itself.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उत्पन्न झालेले जग ब्रह्मापासूनच आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अप्</span>
+    <span class="word-iast">ap</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, feminine, ablative plural</span><span class="bl-mr lang-mr">नाम, स्त्रीलिंगी, पंचमी अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अद्भ्यः</span><span class="bl-mr lang-mr">या श्लोकात: अद्भ्यः</span></div>
+  <p class="word-meaning lang-en">from the waters; in the bhāṣya, before the five elements accompanied by water</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाण्यांपासून; (भाष्यात) पाण्यासहित पंचमहाभूतांआधी</p>
+  <div class="word-usage">
+    <div class="deva">अद्भ्यः पूर्वं हिरण्यगर्भ आसीत्।</div>
+    <div class="usage-iast">adbhyaḥ pūrvaṃ hiraṇyagarbha āsīt.</div>
+    <div class="usage-meaning lang-en">Hiraṇyagarbha existed before the waters.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाण्याआधी हिरण्यगर्भ होता.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अजायत</span>
+    <span class="word-iast">ajāyata</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, imperfect, middle, 3rd person singular (from √जन्, class 4)</span><span class="bl-mr lang-mr">क्रियापद, अनद्यतन भूतकाळ, आत्मनेपदी, तृतीय पुरुष एकवचन (√जन् पासून, वर्ग 4)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: अजायत</span><span class="bl-mr lang-mr">या श्लोकात: अजायत</span></div>
+  <p class="word-meaning lang-en">was born, came into being</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उत्पन्न झाला, जन्मला</p>
+  <div class="word-usage">
+    <div class="deva">प्रथमं हिरण्यगर्भोऽजायत।</div>
+    <div class="usage-iast">prathamaṃ hiraṇyagarbho &#x27;jāyata.</div>
+    <div class="usage-meaning lang-en">First, Hiraṇyagarbha was born.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रथम हिरण्यगर्भ उत्पन्न झाला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुहा</span>
+    <span class="word-iast">guhā</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun, feminine, accusative singular (from √गुह्, &#x27;to conceal&#x27;)</span><span class="bl-mr lang-mr">नाम, स्त्रीलिंगी, द्वितीया एकवचन (√गुह् पासून, 'लपवणे')</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: गुहां</span><span class="bl-mr lang-mr">या श्लोकात: गुहां</span></div>
+  <p class="word-meaning lang-en">the cave; the space of the heart (hṛdayākāśa)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुहा; हृदयाकाश</p>
+  <div class="word-usage">
+    <div class="deva">गुहां प्रविश्य आत्मा तिष्ठति।</div>
+    <div class="usage-iast">guhāṃ praviśya ātmā tiṣṭhati.</div>
+    <div class="usage-meaning lang-en">Having entered the cave, the Self abides.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुहेत प्रवेश करून आत्मा राहतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रविश्य</span>
+    <span class="word-iast">praviśya</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">absolutive (gerund) of प्र + √विश्, class 6</span><span class="bl-mr lang-mr">पूर्वकालवाचक धातुसाधित (पूर्वकालवाचक धातुसाधित) प्र चे + √विश्, वर्ग 6</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: प्रविश्य</span><span class="bl-mr lang-mr">या श्लोकात: प्रविश्य</span></div>
+  <p class="word-meaning lang-en">having entered</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रवेश करून</p>
+  <div class="word-usage">
+    <div class="deva">हृदयं प्रविश्य ध्यानं कुरु।</div>
+    <div class="usage-iast">hṛdayaṃ praviśya dhyānaṃ kuru.</div>
+    <div class="usage-meaning lang-en">Having entered the heart, meditate.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हृदयात प्रवेश करून ध्यान कर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तिष्ठत्</span>
+    <span class="word-iast">tiṣṭhat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">present participle of √स्था, masculine, accusative singular</span><span class="bl-mr lang-mr">वर्तमानकालवाचक कृदंत √स्था चे, पुल्लिंगी, द्वितीया एकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: तिष्ठन्तम्</span><span class="bl-mr lang-mr">या श्लोकात: तिष्ठन्तम्</span></div>
+  <p class="word-meaning lang-en">abiding, remaining, standing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राहणारा, स्थित</p>
+  <div class="word-usage">
+    <div class="deva">सर्वभूतेषु तिष्ठन्तं पश्य।</div>
+    <div class="usage-iast">sarvabhūteṣu tiṣṭhantaṃ paśya.</div>
+    <div class="usage-meaning lang-en">See him abiding in all beings.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व भूतांत राहणाऱ्याला पाहा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूत</span>
+    <span class="word-iast">bhūta</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">noun (past participle of √भू used as noun), neuter, instrumental plural</span><span class="bl-mr lang-mr">नाम (भूतकाळ कृदंत √भू चे वापरलेले म्हणून नाम), नपुंसकलिंगी, तृतीया अनेकवचन</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: भूतेभिः</span><span class="bl-mr lang-mr">या श्लोकात: भूतेभिः</span></div>
+  <p class="word-meaning lang-en">with the elements/beings — those characterized as effects and instruments (kāryakaraṇa)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भूतांसह — कार्यकारणरूप भूतांसह</p>
+  <div class="word-usage">
+    <div class="deva">भूतेभिः सहात्मा वर्तते।</div>
+    <div class="usage-iast">bhūtebhiḥ sahātmā vartate.</div>
+    <div class="usage-meaning lang-en">The Self exists together with the elements.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत्मा भूतांसह असतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">व्यपश्यत</span>
+    <span class="word-iast">vyapaśyat</span>
+  </div>
+  <div><span class="word-grammar"><span class="bl-en lang-en">verb, imperfect, active, 3rd person singular (from वि + √दृश्, class 1)</span><span class="bl-mr lang-mr">क्रियापद, अनद्यतन भूतकाळ, कर्तरि, तृतीय पुरुष एकवचन (वि पासून + √दृश्, वर्ग 1)</span></span></div>
+  <div class="word-form"><span class="bl-en lang-en">In this verse: व्यपश्यत</span><span class="bl-mr lang-mr">या श्लोकात: व्यपश्यत</span></div>
+  <p class="word-meaning lang-en">saw clearly, perceived (glossed in the bhāṣya as paśyati, &#x27;sees&#x27;)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्पष्टपणे पाहिले (भाष्यात &#x27;पाहतो&#x27; असा अर्थ)</p>
+  <div class="word-usage">
+    <div class="deva">मुनिः सत्यं व्यपश्यत।</div>
+    <div class="usage-iast">muniḥ satyaṃ vyapaśyat.</div>
+    <div class="usage-meaning lang-en">The sage saw the truth clearly.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुनीने सत्य स्पष्टपणे पाहिले.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The cosmic and the intimate are one vision here. Hiraṇyagarbha — the first-born, the cosmic mind that precedes even the elements — is not to be sought in some remote heaven; the mantra locates him in the cave of the heart, dwelling together with the very elements he preceded, perceiving the world of sound and touch from within. To &#x27;see&#x27; him is therefore not cosmology but recognition: the intelligence that orders the universe is the same awareness looking out from behind your own eyes. Whoever sees this sees Brahman — not as an object among objects, but as the seer in whom the whole drama of the elements plays.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>येथे वैश्विक आणि आंतरिक ही एकच दृष्टी आहे. हिरण्यगर्भ — प्रथमज, भूतांआधीचाही वैश्विक मन — एखाद्या दूरच्या स्वर्गात शोधायचा नाही; मंत्र त्याला हृदयाच्या गुहेत ठेवतो — ज्या भूतांच्या आधी तो होता त्यांच्यासह राहणारा, आतून शब्दस्पर्शांचे जग जाणणारा. त्याला &#x27;पाहणे&#x27; म्हणजे विश्वशास्त्र नव्हे तर ओळख आहे : विश्वाला व्यवस्था देणारी बुद्धी हीच तुमच्या स्वतःच्या डोळ्यांमागून पाहणारी जाणीव आहे. जो हे पाहतो तो ब्रह्म पाहतो — वस्तूंमधील एक वस्तू म्हणून नव्हे, तर तो द्रष्टा म्हणून ज्यात भूतांचे संपूर्ण नाटक खेळले जाते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src"><span class="bl-en lang-en">Ānandagiri&#x27;s Ṭīkā</span><span class="bl-mr lang-mr">आनंदगिरींची टीका</span></div><div class="lang-en"><div class="trans-label">English</div><p>On &#x27;adbhyaḥ pūrvam&#x27; the Ṭīkā dwells on Śaṅkara&#x27;s careful qualification — &#x27;apsahitebhyaḥ pañcabhūtebhyaḥ, na kevalābhyaḥ adbhyaḥ&#x27; — because a careless reader might take the waters literally, as one element among five, and miss the cosmogonic claim: Hiraṇyagarbha precedes the entire elemental order, water being named only as its representative. On &#x27;sarvaprāṇiguhāṃ hṛdayākāśam&#x27; the gloss performs the decisive turn of the mantra: the first-born, though cosmic in origin, is to be contemplated as entered into the heart-cave of every being, so that the macrocosmic and microcosmic visions coincide in a single locus. And on &#x27;bhūtebhiḥ kāryakaraṇalakṣaṇaiḥ saha&#x27; the Ṭīkā notes the paradox Śaṅkara intends: the one who is &#x27;before&#x27; the elements nevertheless abides &#x27;with&#x27; them — transcendence and immanence held together, the former grounding the latter. To see him thus, &#x27;ya evaṃ paśyati,&#x27; is already to see Brahman, for there is nothing in the vision that is not Brahman.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>&#x27;अद्भ्यः पूर्वम्&#x27; यावर टीका शंकराचार्यांच्या काळजीपूर्वक स्पष्टीकरणावर थांबते — &#x27;अप्सहितेभ्यः पञ्चभूतेभ्यः, न केवलाभ्यः अद्भ्यः&#x27; — कारण निष्काळजी वाचक पाण्याला शब्दशः, पाचांतील एक भूत म्हणून घेऊन विश्वोत्पत्तीचा दावा चुकवू शकतो : हिरण्यगर्भ संपूर्ण भौतिक क्रमाच्या आधी आहे, पाणी हे फक्त त्याचे प्रतिनिधी म्हणून नावाला आले आहे. &#x27;सर्वप्राणिगुहां हृदयाकाशम्&#x27; यावर टीका मंत्राचा निर्णायक वळण घडवते : प्रथमज जरी उत्पत्तीने वैश्विक असला तरी त्याचे ध्यान प्रत्येक प्राण्याच्या हृदयगुहेत प्रवेश केलेला म्हणून करायचे आहे, जेणेकरून बृहत् आणि सूक्ष्म या दोन्ही दृष्टी एकाच ठिकाणी मिळतील. आणि &#x27;भूतेभिः कार्यकरणलक्षणैः सह&#x27; यावर टीका शंकराचार्यांना अभिप्रेत असलेला विरोधाभास नोंदवते : जो भूतांच्या &#x27;आधी&#x27; आहे तोच त्यांच्यासह &#x27;राहतो&#x27; — पारलौकिकता आणि अंतर्व्याप्ती एकत्र धरलेल्या, पहिली दुसरीचा आधार. त्याला अशा प्रकारे पाहणे — &#x27;य एवं पश्यति&#x27; — हेच ब्रह्म पाहणे आहे, कारण त्या दर्शनात ब्रह्म नसलेले काहीच नाही.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Advaita-vedānta reading</span><span class="bl-mr lang-mr">अद्वैत-वेदान्त वाचन</span></div><div class="lang-en"><div class="trans-label">English</div><p>This mantra closes the circle opened in the creation accounts: the first effect of Brahman — Hiraṇyagarbha, born of tapas, prior to the elements — re-enters creation as its innermost dweller. The Advaitic point is structural, not devotional: if the cosmic mind precedes the elements yet dwells with them in the heart-cave, then the distinction between the creator without and the knower within collapses. &#x27;Śabdādīn upalabhamānam&#x27; is the tell: the cosmic person is described not as ruling from afar but as perceiving — the very act that defines the jīva. The mantra thus prepares the great identity by stages: first the lord is brought near (2.1.4–5), then the cosmic person is brought inside, until in the following mantras the seeker will be told that the one in the heart-cave is none other than the Self he has been seeking all along.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा मंत्र सृष्टीवर्णनांत उघडलेले वर्तुळ बंद करतो : ब्रह्माचे प्रथम कार्य — तपापासून जन्मलेला, भूतांआधीचा हिरण्यगर्भ — सृष्टीत तिचा अंतरतम निवासी म्हणून पुनः प्रवेश करतो. अद्वैती मुद्दा रचनात्मक आहे, भक्तिपर नाही : जर वैश्विक मन भूतांच्या आधी असूनही हृदयगुहेत त्यांच्यासह राहते, तर बाहेरचा स्रष्टा आणि आतला ज्ञाता यांतील भेद कोसळतो. &#x27;शब्दादीन् उपलभमानम्&#x27; हेच सूचक आहे : वैश्विक पुरुषाचे वर्णन दूरून राज्य करणारा म्हणून नव्हे तर जाणणारा म्हणून केले आहे — जीच क्रिया जीवाची व्याख्या करते. अशा प्रकारे मंत्र महान् तादात्म्याची तयारी टप्प्याटप्प्याने करतो : प्रथम स्वामी जवळ आणला जातो (2.1.4–5), मग वैश्विक पुरुष आत आणला जातो, जोपर्यंत पुढील मंत्रांत साधकाला सांगितले जाईल की हृदयगुहेतील तोच तो आत्मा आहे ज्याचा तो सुरुवातीपासून शोध घेत आहे.</p></div></div><div class="commentary"><div class="src"><span class="bl-en lang-en">Sādhana perspective</span><span class="bl-mr lang-mr">साधनेचा दृष्टिकोन</span></div><div class="lang-en"><div class="trans-label">English</div><p>Meditation needs an object, and this mantra supplies the grandest one available to the mind: the first-born, before the waters, dwelling in the cave of the heart. The sādhaka is not asked to picture an abstraction but to contemplate a presence — one that produced the bodies of gods and men and then entered them, that perceives the world of sound from within the perceiver. The practice hidden here is a progressive interiorization: begin with the cosmic (pūrvam, before all), follow it as it enters (praviśya), and find it abiding (tiṣṭhantam) exactly where you are. When the vastness of Hiraṇyagarbha is discovered seated in the small cave of one&#x27;s own heart, the heart is found to be not small at all — and that discovery is the beginning of the end of seeking.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ध्यानाला आलंबन लागते, आणि हा मंत्र मनाला उपलब्ध असलेले सर्वांत भव्य आलंबन देतो : प्रथमज, पाण्याआधीचा, हृदयगुहेत राहणारा. साधकाला अमूर्त कल्पना करण्यास सांगितलेले नाही तर एका सान्निध्याचे ध्यान करण्यास सांगितले आहे — ज्याने देवमानवांची शरीरे उत्पन्न केली आणि मग त्यांत प्रवेश केला, जो जाणणाऱ्याच्या आतून शब्दांचे जग जाणतो. येथे लपलेली साधना ही क्रमशः अंतर्मुखता आहे : वैश्विकापासून सुरुवात करा (पूर्वम्, सर्वांच्या आधी), तो प्रवेश करतो तसा त्याचा मागोवा घ्या (प्रविश्य), आणि तो तुम्ही जेथे आहात तेथेच राहताना (तिष्ठन्तम्) सापडा. जेव्हा हिरण्यगर्भाची विशालता स्वतःच्याच हृदयाच्या लहान गुहेत बसलेली आढळते, तेव्हा हृदय मुळीच लहान नसल्याचे आढळते — आणि तो शोध म्हणजे शोधाच्या अंताची सुरुवात आहे.</p></div></div>
+
+
+<div class="pagenav"><a href="verse-76.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div><span class="bl-en lang-en">Mantra 2.1.5</span><span class="bl-mr lang-mr">मंत्र 2.1.5</span></div></a><a class="next" href="verse-78.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div><span class="bl-en lang-en">Mantra 2.1.7</span><span class="bl-mr lang-mr">मंत्र 2.1.7</span></div></a></div>
+
+<div class="jayjay end deva">॥ ॐ सह नाववतु सह नौ भुनक्तु ॥</div>
+<div class="footer"><span class="bl-en lang-en">Kaṭha Upaniṣad Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">कठ उपनिषद अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'katha-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
