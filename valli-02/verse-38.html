@@ -127,6 +127,14 @@ body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="
 body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
 /*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/body[data-lang="both"] .brand .bl-mr,body[data-lang="both"] .crumb .bl-mr,body[data-lang="both"] .here .bl-mr{display:inline;margin:0}
 body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-mr::before,body[data-lang="both"] .here .bl-mr::before{content:" / ";opacity:.6}/*BR-CSS*/
+
+/* verse-labels */
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:inherit;margin:0 0 .8rem}
+.pillrow .speaker,.pillrow .chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5;margin:0}
+.pillrow .lang-mr,.pillrow .lang-en{display:inline;margin:0;font-size:inherit;color:inherit}
+body[data-lang="en"] .pillrow .lang-mr{display:none}
+body[data-lang="mr"] .pillrow .lang-en{display:none}
+body[data-lang="en"] .pillrow .lang-sep,body[data-lang="mr"] .pillrow .lang-sep{display:none}
 </style>
 <link rel="stylesheet" href="../audio/verse-audio.css">
 </head>
@@ -148,7 +156,7 @@ body[data-lang="both"] .brand .bl-mr::before,body[data-lang="both"] .crumb .bl-m
 <h1><span class="bl-en lang-en">Mantra 1.2.9</span><span class="bl-mr lang-mr">मंत्र 1.2.9</span></h1>
 <p class="meta"><span class="bl-en lang-en">Adhyāya 1, Vallī 2 — Śreyas and Preyas: the Good and the Pleasant · द्वितीया वल्ली · Mantra 38 of 120</span><span class="bl-mr lang-mr">अध्याय 1, वल्ली 2 — श्रेयस आणि प्रेयस: कल्याणकारक आणि सुखकारक · द्वितीया वल्ली · मंत्र 38 / 120</span></p>
 <p class="chandas"><span class="bl-en lang-en">Form · padya (verse) · Triṣṭubh — pādas of 11 syllables (counted from the received text)</span><span class="bl-mr lang-mr">रूप · पद्य · त्रिष्टुभ् — 11 अक्षरांचे पाद (प्राप्त पाठावरून मोजलेले)</span></p>
-<div class="speaker"><span class="deva">मृत्युः</span> <span class="bl-en lang-en">· Yama</span><span class="bl-mr lang-mr">· यम</span></div>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">मृत्युः</span> &rarr; <span class="deva">नचिकेताः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Yama &rarr; Naciketas</span></span></div>
 <div class="verse-block">
   <div class="deva verse-deva">नैषा तर्केण मतिरापनेया प्रोक्तान्येनैव सुज्ञानाय प्रेष्ठ ।<br>यां त्वमापः सत्यधृतिर्बतासि त्वादृङ्नो भूयान्नचिकेतः प्रष्टा ॥ ९ ॥</div>
   <div class="verse-iast">naiṣā tarkeṇa matir āpaneyā proktānyenaiva sujñānāya preṣṭha |<br>yāṃ tvam āpaḥ satyadhṛtir batāsi tvādṛṅ no bhūyān naciketaḥ praṣṭā || 9 ||</div>
